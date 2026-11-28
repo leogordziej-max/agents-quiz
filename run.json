@@ -1,5 +1,5 @@
 {
- "debut": "2026-11-27T17:18:29",
+ "debut": "2026-11-28T16:57:36",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Langue française, Inventions, Records",
-    "Évités (déjà faits récemment) : Espace, Mythologie, Cinéma, Sciences, Musique, Sport"
+    "Thèmes du jour : Histoire, Cinéma, Corps humain",
+    "Évités (déjà faits récemment) : Sciences, Musique, Sport, Langue française, Inventions, Records"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (114 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (111 restantes)",
    "details": [
-    "Quelle créature change en pierre d'un regard ?",
-    "Qui a dit « Veni, vidi, vici » ?",
-    "Quel est l'hymne national français ?"
+    "Qui a gagné la Coupe du monde de foot 2018 ?",
+    "Combien font 7 fois 8 ?",
+    "Qui a écrit Le Petit Prince ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.6 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.2 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.18
+   "duree": 3.25
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.18,
+   "debut": 3.25,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_016.mp4",
+   "message": "Vidéo montée : quiz_017.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 18.65
+   "duree": 14.16
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 22.83,
+   "debut": 17.42,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.6 s",
-    "Poids 3.8 Mo"
+    "Durée 32.2 s",
+    "Poids 3.7 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 22.88,
+   "debut": 17.45,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-11-27_quiz_016.mp4",
+    "Fichier : tiktoks/2026-11-28_quiz_017.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_016.mp4",
- "duree_totale": 22.9,
+ "video": "quiz_017.mp4",
+ "duree_totale": 17.5,
  "quiz": [
   {
-   "theme": "Mythologie",
-   "question": "Quelle créature change en pierre d'un regard ?",
+   "theme": "Sport",
+   "question": "Qui a gagné la Coupe du monde de foot 2018 ?",
    "options": [
-    "Le Minotaure",
-    "Le Cyclope",
-    "Méduse"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Méduse !",
-   "bonus": "Persée lui a coupé la tête."
-  },
-  {
-   "theme": "Histoire",
-   "question": "Qui a dit « Veni, vidi, vici » ?",
-   "options": [
-    "Jules César",
-    "Néron",
-    "Auguste"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Jules César !",
-   "bonus": "« Je suis venu, j'ai vu, j'ai vaincu. »"
-  },
-  {
-   "theme": "Histoire",
-   "question": "Quel est l'hymne national français ?",
-   "options": [
-    "L'Internationale",
-    "La Marseillaise",
-    "Le Chant du départ"
+    "La Croatie",
+    "La France",
+    "La Belgique"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : La Marseillaise !",
-   "bonus": "Écrite par Rouget de Lisle en 1792."
+   "reponse_voix": "Réponse B : La France !",
+   "bonus": "Victoire 4-2 en finale contre la Croatie."
+  },
+  {
+   "theme": "Sciences",
+   "question": "Combien font 7 fois 8 ?",
+   "options": [
+    "54",
+    "56",
+    "64"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : 56 !",
+   "bonus": "Astuce : 5, 6, 7, 8 → 56 = 7 × 8."
+  },
+  {
+   "theme": "Littérature",
+   "question": "Qui a écrit Le Petit Prince ?",
+   "options": [
+    "Jules Verne",
+    "Albert Camus",
+    "Saint-Exupéry"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Saint-Exupéry !",
+   "bonus": "Il était aussi aviateur."
   }
  ]
 }

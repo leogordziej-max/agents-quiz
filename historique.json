@@ -47,13 +47,13 @@
   "Combien d'étoiles sur le drapeau européen ?",
   "Quelle créature change en pierre d'un regard ?",
   "Qui a dit « Veni, vidi, vici » ?",
-  "Quel est l'hymne national français ?"
+  "Quel est l'hymne national français ?",
+  "Qui a gagné la Coupe du monde de foot 2018 ?",
+  "Combien font 7 fois 8 ?",
+  "Qui a écrit Le Petit Prince ?"
  ],
- "videos": 16,
+ "videos": 17,
  "themes_recents": [
-  "Corps humain",
-  "Histoire",
-  "Art",
   "Espace",
   "Mythologie",
   "Cinéma",
@@ -62,6 +62,9 @@
   "Sport",
   "Langue française",
   "Inventions",
-  "Records"
+  "Records",
+  "Histoire",
+  "Cinéma",
+  "Corps humain"
  ]
 }
