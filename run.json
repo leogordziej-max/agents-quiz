@@ -1,5 +1,5 @@
 {
- "debut": "2026-11-28T16:57:36",
+ "debut": "2026-11-29T16:56:33",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Histoire, Cinéma, Corps humain",
-    "Évités (déjà faits récemment) : Sciences, Musique, Sport, Langue française, Inventions, Records"
+    "Thèmes du jour : Musique, Art, Sciences",
+    "Évités (déjà faits récemment) : Langue française, Inventions, Records, Histoire, Cinéma, Corps humain"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (111 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (108 restantes)",
    "details": [
-    "Qui a gagné la Coupe du monde de foot 2018 ?",
-    "Combien font 7 fois 8 ?",
-    "Qui a écrit Le Petit Prince ?"
+    "Quel signe termine une question ?",
+    "Tous les combien d'années ont lieu les JO d'été ?",
+    "De quel pays vient la pizza ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.2 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.4 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 3.25
+   "duree": 5.06
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 3.25,
+   "debut": 5.06,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_017.mp4",
+   "message": "Vidéo montée : quiz_018.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 14.16
+   "duree": 23.54
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 17.42,
+   "debut": 28.6,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.2 s",
-    "Poids 3.7 Mo"
+    "Durée 32.4 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 17.45,
+   "debut": 28.65,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-11-28_quiz_017.mp4",
+    "Fichier : tiktoks/2026-11-29_quiz_018.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_017.mp4",
- "duree_totale": 17.5,
+ "video": "quiz_018.mp4",
+ "duree_totale": 28.7,
  "quiz": [
   {
+   "theme": "Langue française",
+   "question": "Quel signe termine une question ?",
+   "options": [
+    "Le point d'interrogation",
+    "Le point-virgule",
+    "Les deux-points"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Le point d'interrogation !",
+   "bonus": "En français, on met une espace avant."
+  },
+  {
    "theme": "Sport",
-   "question": "Qui a gagné la Coupe du monde de foot 2018 ?",
+   "question": "Tous les combien d'années ont lieu les JO d'été ?",
    "options": [
-    "La Croatie",
-    "La France",
-    "La Belgique"
+    "Tous les 2 ans",
+    "Tous les 4 ans",
+    "Tous les 5 ans"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : La France !",
-   "bonus": "Victoire 4-2 en finale contre la Croatie."
+   "reponse_voix": "Réponse B : Tous les 4 ans !",
+   "bonus": "Paris les a accueillis en 2024."
   },
   {
-   "theme": "Sciences",
-   "question": "Combien font 7 fois 8 ?",
+   "theme": "Nourriture",
+   "question": "De quel pays vient la pizza ?",
    "options": [
-    "54",
-    "56",
-    "64"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : 56 !",
-   "bonus": "Astuce : 5, 6, 7, 8 → 56 = 7 × 8."
-  },
-  {
-   "theme": "Littérature",
-   "question": "Qui a écrit Le Petit Prince ?",
-   "options": [
-    "Jules Verne",
-    "Albert Camus",
-    "Saint-Exupéry"
+    "La Grèce",
+    "L'Espagne",
+    "L'Italie"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Saint-Exupéry !",
-   "bonus": "Il était aussi aviateur."
+   "reponse_voix": "Réponse C : L'Italie !",
+   "bonus": "La margherita reprend les couleurs du drapeau."
   }
  ]
 }

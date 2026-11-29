@@ -50,13 +50,13 @@
   "Quel est l'hymne national français ?",
   "Qui a gagné la Coupe du monde de foot 2018 ?",
   "Combien font 7 fois 8 ?",
-  "Qui a écrit Le Petit Prince ?"
+  "Qui a écrit Le Petit Prince ?",
+  "Quel signe termine une question ?",
+  "Tous les combien d'années ont lieu les JO d'été ?",
+  "De quel pays vient la pizza ?"
  ],
- "videos": 17,
+ "videos": 18,
  "themes_recents": [
-  "Espace",
-  "Mythologie",
-  "Cinéma",
   "Sciences",
   "Musique",
   "Sport",
@@ -65,6 +65,9 @@
   "Records",
   "Histoire",
   "Cinéma",
-  "Corps humain"
+  "Corps humain",
+  "Musique",
+  "Art",
+  "Sciences"
  ]
 }
