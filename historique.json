@@ -53,13 +53,13 @@
   "Qui a écrit Le Petit Prince ?",
   "Quel signe termine une question ?",
   "Tous les combien d'années ont lieu les JO d'été ?",
-  "De quel pays vient la pizza ?"
+  "De quel pays vient la pizza ?",
+  "Quelle agence spatiale est européenne ?",
+  "Combien de côtés a un hexagone ?",
+  "Quelle vitamine le soleil aide-t-il à produire ?"
  ],
- "videos": 18,
+ "videos": 19,
  "themes_recents": [
-  "Sciences",
-  "Musique",
-  "Sport",
   "Langue française",
   "Inventions",
   "Records",
@@ -68,6 +68,9 @@
   "Corps humain",
   "Musique",
   "Art",
-  "Sciences"
+  "Sciences",
+  "Inventions",
+  "Sport",
+  "Nourriture"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "debut": "2026-11-29T16:56:33",
+ "debut": "2026-11-30T17:12:56",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Musique, Art, Sciences",
-    "Évités (déjà faits récemment) : Langue française, Inventions, Records, Histoire, Cinéma, Corps humain"
+    "Thèmes du jour : Inventions, Sport, Nourriture",
+    "Évités (déjà faits récemment) : Histoire, Cinéma, Corps humain, Musique, Art, Sciences"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (108 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (105 restantes)",
    "details": [
-    "Quel signe termine une question ?",
-    "Tous les combien d'années ont lieu les JO d'été ?",
-    "De quel pays vient la pizza ?"
+    "Quelle agence spatiale est européenne ?",
+    "Combien de côtés a un hexagone ?",
+    "Quelle vitamine le soleil aide-t-il à produire ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.4 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.6 s",
    "details": [
     "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.06
+   "duree": 4.49
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.06,
+   "debut": 4.49,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_018.mp4",
+   "message": "Vidéo montée : quiz_019.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 23.54
+   "duree": 19.32
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 28.6,
+   "debut": 23.81,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.4 s",
-    "Poids 3.8 Mo"
+    "Durée 31.6 s",
+    "Poids 3.7 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 28.65,
+   "debut": 23.85,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-11-29_quiz_018.mp4",
+    "Fichier : tiktoks/2026-11-30_quiz_019.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_018.mp4",
- "duree_totale": 28.7,
+ "video": "quiz_019.mp4",
+ "duree_totale": 23.9,
  "quiz": [
   {
-   "theme": "Langue française",
-   "question": "Quel signe termine une question ?",
+   "theme": "Espace",
+   "question": "Quelle agence spatiale est européenne ?",
    "options": [
-    "Le point d'interrogation",
-    "Le point-virgule",
-    "Les deux-points"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le point d'interrogation !",
-   "bonus": "En français, on met une espace avant."
-  },
-  {
-   "theme": "Sport",
-   "question": "Tous les combien d'années ont lieu les JO d'été ?",
-   "options": [
-    "Tous les 2 ans",
-    "Tous les 4 ans",
-    "Tous les 5 ans"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Tous les 4 ans !",
-   "bonus": "Paris les a accueillis en 2024."
-  },
-  {
-   "theme": "Nourriture",
-   "question": "De quel pays vient la pizza ?",
-   "options": [
-    "La Grèce",
-    "L'Espagne",
-    "L'Italie"
+    "La NASA",
+    "Roscosmos",
+    "L'ESA"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : L'Italie !",
-   "bonus": "La margherita reprend les couleurs du drapeau."
+   "reponse_voix": "Réponse C : L'ESA !",
+   "bonus": "Ses fusées décollent de Kourou, en Guyane."
+  },
+  {
+   "theme": "Sciences",
+   "question": "Combien de côtés a un hexagone ?",
+   "options": [
+    "Cinq",
+    "Huit",
+    "Six"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Six !",
+   "bonus": "La France est surnommée l'Hexagone."
+  },
+  {
+   "theme": "Corps humain",
+   "question": "Quelle vitamine le soleil aide-t-il à produire ?",
+   "options": [
+    "La vitamine C",
+    "La vitamine A",
+    "La vitamine D"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : La vitamine D !",
+   "bonus": "Elle aide à fixer le calcium."
   }
  ]
 }
