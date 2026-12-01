@@ -56,13 +56,13 @@
   "De quel pays vient la pizza ?",
   "Quelle agence spatiale est européenne ?",
   "Combien de côtés a un hexagone ?",
-  "Quelle vitamine le soleil aide-t-il à produire ?"
+  "Quelle vitamine le soleil aide-t-il à produire ?",
+  "Avec quelle graine fait-on le chocolat ?",
+  "Qui a inventé l'écriture pour aveugles ?",
+  "Qui a lancé l'imprimerie moderne en Europe ?"
  ],
- "videos": 19,
+ "videos": 20,
  "themes_recents": [
-  "Langue française",
-  "Inventions",
-  "Records",
   "Histoire",
   "Cinéma",
   "Corps humain",
@@ -71,6 +71,9 @@
   "Sciences",
   "Inventions",
   "Sport",
-  "Nourriture"
+  "Nourriture",
+  "Mythologie",
+  "Corps humain",
+  "Histoire"
  ]
 }

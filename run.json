@@ -1,5 +1,5 @@
 {
- "debut": "2026-11-30T17:12:56",
+ "debut": "2026-12-01T18:05:51",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Inventions, Sport, Nourriture",
-    "Évités (déjà faits récemment) : Histoire, Cinéma, Corps humain, Musique, Art, Sciences"
+    "Thèmes du jour : Mythologie, Corps humain, Histoire",
+    "Évités (déjà faits récemment) : Musique, Art, Sciences, Inventions, Sport, Nourriture"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (105 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (102 restantes)",
    "details": [
-    "Quelle agence spatiale est européenne ?",
-    "Combien de côtés a un hexagone ?",
-    "Quelle vitamine le soleil aide-t-il à produire ?"
+    "Avec quelle graine fait-on le chocolat ?",
+    "Qui a inventé l'écriture pour aveugles ?",
+    "Qui a lancé l'imprimerie moderne en Europe ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.6 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.5 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.49
+   "duree": 5.41
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.49,
+   "debut": 5.41,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_019.mp4",
+   "message": "Vidéo montée : quiz_020.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 19.32
+   "duree": 21.38
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 23.81,
+   "debut": 26.79,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.6 s",
-    "Poids 3.7 Mo"
+    "Durée 31.5 s",
+    "Poids 3.6 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 23.85,
+   "debut": 26.84,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-11-30_quiz_019.mp4",
+    "Fichier : tiktoks/2026-12-01_quiz_020.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_019.mp4",
- "duree_totale": 23.9,
+ "video": "quiz_020.mp4",
+ "duree_totale": 26.8,
  "quiz": [
   {
-   "theme": "Espace",
-   "question": "Quelle agence spatiale est européenne ?",
+   "theme": "Nourriture",
+   "question": "Avec quelle graine fait-on le chocolat ?",
    "options": [
-    "La NASA",
-    "Roscosmos",
-    "L'ESA"
+    "Le cacao",
+    "Le café",
+    "La vanille"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : L'ESA !",
-   "bonus": "Ses fusées décollent de Kourou, en Guyane."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Le cacao !",
+   "bonus": "Les Aztèques le buvaient amer et épicé."
   },
   {
-   "theme": "Sciences",
-   "question": "Combien de côtés a un hexagone ?",
+   "theme": "Inventions",
+   "question": "Qui a inventé l'écriture pour aveugles ?",
    "options": [
-    "Cinq",
-    "Huit",
-    "Six"
+    "Louis Braille",
+    "Valentin Haüy",
+    "Charles Barbier"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Six !",
-   "bonus": "La France est surnommée l'Hexagone."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Louis Braille !",
+   "bonus": "Il était lui-même aveugle depuis l'enfance."
   },
   {
-   "theme": "Corps humain",
-   "question": "Quelle vitamine le soleil aide-t-il à produire ?",
+   "theme": "Histoire",
+   "question": "Qui a lancé l'imprimerie moderne en Europe ?",
    "options": [
-    "La vitamine C",
-    "La vitamine A",
-    "La vitamine D"
+    "Gutenberg",
+    "Léonard de Vinci",
+    "Galilée"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : La vitamine D !",
-   "bonus": "Elle aide à fixer le calcium."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Gutenberg !",
+   "bonus": "Vers 1450, à Mayence."
   }
  ]
 }
