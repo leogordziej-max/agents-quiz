@@ -59,13 +59,13 @@
   "Quelle vitamine le soleil aide-t-il à produire ?",
   "Avec quelle graine fait-on le chocolat ?",
   "Qui a inventé l'écriture pour aveugles ?",
-  "Qui a lancé l'imprimerie moderne en Europe ?"
+  "Qui a lancé l'imprimerie moderne en Europe ?",
+  "Quel pays a offert la statue de la Liberté aux USA ?",
+  "Quel est le plus grand désert chaud du monde ?",
+  "Combien dure la gestation d'une éléphante ?"
  ],
- "videos": 20,
+ "videos": 21,
  "themes_recents": [
-  "Histoire",
-  "Cinéma",
-  "Corps humain",
   "Musique",
   "Art",
   "Sciences",
@@ -74,6 +74,9 @@
   "Nourriture",
   "Mythologie",
   "Corps humain",
-  "Histoire"
+  "Histoire",
+  "Cinéma",
+  "Animaux",
+  "Art"
  ]
 }

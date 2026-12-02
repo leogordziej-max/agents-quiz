@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-01T18:05:51",
+ "debut": "2026-12-02T18:00:20",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Mythologie, Corps humain, Histoire",
-    "Évités (déjà faits récemment) : Musique, Art, Sciences, Inventions, Sport, Nourriture"
+    "Thèmes du jour : Cinéma, Animaux, Art",
+    "Évités (déjà faits récemment) : Inventions, Sport, Nourriture, Mythologie, Corps humain, Histoire"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (102 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (99 restantes)",
    "details": [
-    "Avec quelle graine fait-on le chocolat ?",
-    "Qui a inventé l'écriture pour aveugles ?",
-    "Qui a lancé l'imprimerie moderne en Europe ?"
+    "Quel pays a offert la statue de la Liberté aux USA ?",
+    "Quel est le plus grand désert chaud du monde ?",
+    "Combien dure la gestation d'une éléphante ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.5 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.9 s",
    "details": [
     "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.41
+   "duree": 4.26
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.41,
+   "debut": 4.26,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_020.mp4",
+   "message": "Vidéo montée : quiz_021.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 21.38
+   "duree": 18.71
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 26.79,
+   "debut": 22.97,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.5 s",
-    "Poids 3.6 Mo"
+    "Durée 32.9 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 26.84,
+   "debut": 23.01,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-01_quiz_020.mp4",
+    "Fichier : tiktoks/2026-12-02_quiz_021.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_020.mp4",
- "duree_totale": 26.8,
+ "video": "quiz_021.mp4",
+ "duree_totale": 23.0,
  "quiz": [
   {
-   "theme": "Nourriture",
-   "question": "Avec quelle graine fait-on le chocolat ?",
-   "options": [
-    "Le cacao",
-    "Le café",
-    "La vanille"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le cacao !",
-   "bonus": "Les Aztèques le buvaient amer et épicé."
-  },
-  {
-   "theme": "Inventions",
-   "question": "Qui a inventé l'écriture pour aveugles ?",
-   "options": [
-    "Louis Braille",
-    "Valentin Haüy",
-    "Charles Barbier"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Louis Braille !",
-   "bonus": "Il était lui-même aveugle depuis l'enfance."
-  },
-  {
    "theme": "Histoire",
-   "question": "Qui a lancé l'imprimerie moderne en Europe ?",
+   "question": "Quel pays a offert la statue de la Liberté aux USA ?",
    "options": [
-    "Gutenberg",
-    "Léonard de Vinci",
-    "Galilée"
+    "L'Angleterre",
+    "L'Espagne",
+    "La France"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : La France !",
+   "bonus": "Son armature a été conçue par Gustave Eiffel."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Quel est le plus grand désert chaud du monde ?",
+   "options": [
+    "Le Sahara",
+    "Le Gobi",
+    "Le Kalahari"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Gutenberg !",
-   "bonus": "Vers 1450, à Mayence."
+   "reponse_voix": "Réponse A : Le Sahara !",
+   "bonus": "Il est presque aussi grand que les États-Unis."
+  },
+  {
+   "theme": "Animaux",
+   "question": "Combien dure la gestation d'une éléphante ?",
+   "options": [
+    "Environ 9 mois",
+    "Environ 12 mois",
+    "Environ 22 mois"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Environ 22 mois !",
+   "bonus": "Record chez les mammifères terrestres."
   }
  ]
 }
