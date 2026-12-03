@@ -62,13 +62,13 @@
   "Qui a lancé l'imprimerie moderne en Europe ?",
   "Quel pays a offert la statue de la Liberté aux USA ?",
   "Quel est le plus grand désert chaud du monde ?",
-  "Combien dure la gestation d'une éléphante ?"
+  "Combien dure la gestation d'une éléphante ?",
+  "Qui a été le premier empereur des Français ?",
+  "Quel mammifère est capable de voler ?",
+  "En quelle année commence la Première Guerre mondiale ?"
  ],
- "videos": 21,
+ "videos": 22,
  "themes_recents": [
-  "Musique",
-  "Art",
-  "Sciences",
   "Inventions",
   "Sport",
   "Nourriture",
@@ -77,6 +77,9 @@
   "Histoire",
   "Cinéma",
   "Animaux",
-  "Art"
+  "Art",
+  "Records",
+  "Nourriture",
+  "Langue française"
  ]
 }

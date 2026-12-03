@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-02T18:00:20",
+ "debut": "2026-12-03T18:06:42",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Cinéma, Animaux, Art",
-    "Évités (déjà faits récemment) : Inventions, Sport, Nourriture, Mythologie, Corps humain, Histoire"
+    "Thèmes du jour : Records, Nourriture, Langue française",
+    "Évités (déjà faits récemment) : Mythologie, Corps humain, Histoire, Cinéma, Animaux, Art"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (99 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (96 restantes)",
    "details": [
-    "Quel pays a offert la statue de la Liberté aux USA ?",
-    "Quel est le plus grand désert chaud du monde ?",
-    "Combien dure la gestation d'une éléphante ?"
+    "Qui a été le premier empereur des Français ?",
+    "Quel mammifère est capable de voler ?",
+    "En quelle année commence la Première Guerre mondiale ?"
    ],
    "duree": 0.0
   },
@@ -40,35 +40,35 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.9 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.2 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Prouve que t'as une bonne culture générale. Go !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.26
+   "duree": 4.19
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.26,
+   "debut": 4.19,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_021.mp4",
+   "message": "Vidéo montée : quiz_022.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 18.71
+   "duree": 19.33
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 22.97,
+   "debut": 23.52,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.9 s",
+    "Durée 33.2 s",
     "Poids 3.8 Mo"
    ],
    "duree": 0.04
@@ -76,11 +76,11 @@
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 23.01,
+   "debut": 23.57,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-02_quiz_021.mp4",
+    "Fichier : tiktoks/2026-12-03_quiz_022.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_021.mp4",
- "duree_totale": 23.0,
+ "video": "quiz_022.mp4",
+ "duree_totale": 23.6,
  "quiz": [
   {
    "theme": "Histoire",
-   "question": "Quel pays a offert la statue de la Liberté aux USA ?",
+   "question": "Qui a été le premier empereur des Français ?",
    "options": [
-    "L'Angleterre",
-    "L'Espagne",
-    "La France"
+    "Louis XIV",
+    "Charlemagne",
+    "Napoléon Ier"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : La France !",
-   "bonus": "Son armature a été conçue par Gustave Eiffel."
-  },
-  {
-   "theme": "Géographie",
-   "question": "Quel est le plus grand désert chaud du monde ?",
-   "options": [
-    "Le Sahara",
-    "Le Gobi",
-    "Le Kalahari"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le Sahara !",
-   "bonus": "Il est presque aussi grand que les États-Unis."
+   "reponse_voix": "Réponse C : Napoléon Ier !",
+   "bonus": "Sacré à Notre-Dame de Paris en 1804."
   },
   {
    "theme": "Animaux",
-   "question": "Combien dure la gestation d'une éléphante ?",
+   "question": "Quel mammifère est capable de voler ?",
    "options": [
-    "Environ 9 mois",
-    "Environ 12 mois",
-    "Environ 22 mois"
+    "Le hérisson",
+    "La chauve-souris",
+    "La taupe"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : La chauve-souris !",
+   "bonus": "C'est le seul mammifère vraiment volant."
+  },
+  {
+   "theme": "Histoire",
+   "question": "En quelle année commence la Première Guerre mondiale ?",
+   "options": [
+    "1918",
+    "1939",
+    "1914"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Environ 22 mois !",
-   "bonus": "Record chez les mammifères terrestres."
+   "reponse_voix": "Réponse C : 1914 !",
+   "bonus": "Elle s'est terminée le 11 novembre 1918."
   }
  ]
 }
