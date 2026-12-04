@@ -65,13 +65,13 @@
   "Combien dure la gestation d'une éléphante ?",
   "Qui a été le premier empereur des Français ?",
   "Quel mammifère est capable de voler ?",
-  "En quelle année commence la Première Guerre mondiale ?"
+  "En quelle année commence la Première Guerre mondiale ?",
+  "Quel est le plus grand pays du monde ?",
+  "Combien de joueurs par équipe sur un terrain de basket ?",
+  "En quelle année Colomb atteint-il l'Amérique ?"
  ],
- "videos": 22,
+ "videos": 23,
  "themes_recents": [
-  "Inventions",
-  "Sport",
-  "Nourriture",
   "Mythologie",
   "Corps humain",
   "Histoire",
@@ -80,6 +80,9 @@
   "Art",
   "Records",
   "Nourriture",
-  "Langue française"
+  "Langue française",
+  "Espace",
+  "Sport",
+  "Sciences"
  ]
 }
