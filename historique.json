@@ -68,13 +68,13 @@
   "En quelle année commence la Première Guerre mondiale ?",
   "Quel est le plus grand pays du monde ?",
   "Combien de joueurs par équipe sur un terrain de basket ?",
-  "En quelle année Colomb atteint-il l'Amérique ?"
+  "En quelle année Colomb atteint-il l'Amérique ?",
+  "Quelle est la capitale de l'Espagne ?",
+  "Quel mot est un synonyme de « rapide » ?",
+  "Qui a construit les pyramides de Gizeh ?"
  ],
- "videos": 23,
+ "videos": 24,
  "themes_recents": [
-  "Mythologie",
-  "Corps humain",
-  "Histoire",
   "Cinéma",
   "Animaux",
   "Art",
@@ -83,6 +83,9 @@
   "Langue française",
   "Espace",
   "Sport",
-  "Sciences"
+  "Sciences",
+  "Corps humain",
+  "Animaux",
+  "Cinéma"
  ]
 }
