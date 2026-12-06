@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-05T16:58:13",
+ "debut": "2026-12-06T16:57:26",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Corps humain, Animaux, Cinéma",
-    "Évités (déjà faits récemment) : Records, Nourriture, Langue française, Espace, Sport, Sciences"
+    "Thèmes du jour : Langue française, Art, Nourriture",
+    "Évités (déjà faits récemment) : Espace, Sport, Sciences, Corps humain, Animaux, Cinéma"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (90 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (87 restantes)",
    "details": [
-    "Quelle est la capitale de l'Espagne ?",
-    "Quel mot est un synonyme de « rapide » ?",
-    "Qui a construit les pyramides de Gizeh ?"
+    "Qui a créé le World Wide Web ?",
+    "Quel pays a inventé le papier ?",
+    "Quelles sont les couleurs du drapeau italien ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.2 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.8 s",
    "details": [
     "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.25
+   "duree": 3.88
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.25,
+   "debut": 3.88,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_024.mp4",
+   "message": "Vidéo montée : quiz_025.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 17.11
+   "duree": 16.79
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 21.36,
+   "debut": 20.67,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.2 s",
-    "Poids 3.5 Mo"
+    "Durée 31.8 s",
+    "Poids 3.7 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 21.41,
+   "debut": 20.71,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-05_quiz_024.mp4",
+    "Fichier : tiktoks/2026-12-06_quiz_025.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_024.mp4",
- "duree_totale": 21.4,
+ "video": "quiz_025.mp4",
+ "duree_totale": 20.7,
  "quiz": [
   {
-   "theme": "Géographie",
-   "question": "Quelle est la capitale de l'Espagne ?",
+   "theme": "Inventions",
+   "question": "Qui a créé le World Wide Web ?",
    "options": [
-    "Madrid",
-    "Barcelone",
-    "Séville"
+    "Bill Gates",
+    "Steve Jobs",
+    "Tim Berners-Lee"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Tim Berners-Lee !",
+   "bonus": "Au CERN, près de Genève, en 1989."
+  },
+  {
+   "theme": "Inventions",
+   "question": "Quel pays a inventé le papier ?",
+   "options": [
+    "L'Égypte",
+    "La Chine",
+    "La Grèce"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : La Chine !",
+   "bonus": "Cai Lun l'a perfectionné vers l'an 105."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Quelles sont les couleurs du drapeau italien ?",
+   "options": [
+    "Vert, blanc, rouge",
+    "Bleu, blanc, rouge",
+    "Noir, rouge, jaune"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Madrid !",
-   "bonus": "Elle est presque au centre du pays."
-  },
-  {
-   "theme": "Langue française",
-   "question": "Quel mot est un synonyme de « rapide » ?",
-   "options": [
-    "Lent",
-    "Lourd",
-    "Véloce"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Véloce !",
-   "bonus": "Du latin velox, rapide."
-  },
-  {
-   "theme": "Histoire",
-   "question": "Qui a construit les pyramides de Gizeh ?",
-   "options": [
-    "Les Romains",
-    "Les Mayas",
-    "Les Égyptiens"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Les Égyptiens !",
-   "bonus": "La grande pyramide a environ 4 500 ans."
+   "reponse_voix": "Réponse A : Vert, blanc, rouge !",
+   "bonus": "On l'appelle il Tricolore."
   }
  ]
 }

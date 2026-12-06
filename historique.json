@@ -71,13 +71,13 @@
   "En quelle année Colomb atteint-il l'Amérique ?",
   "Quelle est la capitale de l'Espagne ?",
   "Quel mot est un synonyme de « rapide » ?",
-  "Qui a construit les pyramides de Gizeh ?"
+  "Qui a construit les pyramides de Gizeh ?",
+  "Qui a créé le World Wide Web ?",
+  "Quel pays a inventé le papier ?",
+  "Quelles sont les couleurs du drapeau italien ?"
  ],
- "videos": 24,
+ "videos": 25,
  "themes_recents": [
-  "Cinéma",
-  "Animaux",
-  "Art",
   "Records",
   "Nourriture",
   "Langue française",
@@ -86,6 +86,9 @@
   "Sciences",
   "Corps humain",
   "Animaux",
-  "Cinéma"
+  "Cinéma",
+  "Langue française",
+  "Art",
+  "Nourriture"
  ]
 }
