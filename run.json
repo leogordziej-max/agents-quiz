@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-06T16:57:26",
+ "debut": "2026-12-07T17:20:31",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Langue française, Art, Nourriture",
-    "Évités (déjà faits récemment) : Espace, Sport, Sciences, Corps humain, Animaux, Cinéma"
+    "Thèmes du jour : Espace, Mythologie, Sciences",
+    "Évités (déjà faits récemment) : Corps humain, Animaux, Cinéma, Langue française, Art, Nourriture"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (87 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (84 restantes)",
    "details": [
-    "Qui a créé le World Wide Web ?",
-    "Quel pays a inventé le papier ?",
-    "Quelles sont les couleurs du drapeau italien ?"
+    "Quel oiseau ne sait pas voler ?",
+    "Quelles montagnes séparent la France et l'Espagne ?",
+    "À quelle famille appartient le dauphin ?"
    ],
    "duree": 0.0
   },
@@ -40,29 +40,29 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.8 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.9 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Prouve que t'as une bonne culture générale. Go !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 3.88
+   "duree": 3.96
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 3.88,
+   "debut": 3.96,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_025.mp4",
+   "message": "Vidéo montée : quiz_026.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 16.79
+   "duree": 16.67
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 20.67,
+   "debut": 20.62,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
@@ -76,11 +76,11 @@
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 20.71,
+   "debut": 20.66,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-06_quiz_025.mp4",
+    "Fichier : tiktoks/2026-12-07_quiz_026.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_025.mp4",
+ "video": "quiz_026.mp4",
  "duree_totale": 20.7,
  "quiz": [
   {
-   "theme": "Inventions",
-   "question": "Qui a créé le World Wide Web ?",
+   "theme": "Animaux",
+   "question": "Quel oiseau ne sait pas voler ?",
    "options": [
-    "Bill Gates",
-    "Steve Jobs",
-    "Tim Berners-Lee"
+    "L'aigle",
+    "La mouette",
+    "L'autruche"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Tim Berners-Lee !",
-   "bonus": "Au CERN, près de Genève, en 1989."
-  },
-  {
-   "theme": "Inventions",
-   "question": "Quel pays a inventé le papier ?",
-   "options": [
-    "L'Égypte",
-    "La Chine",
-    "La Grèce"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : La Chine !",
-   "bonus": "Cai Lun l'a perfectionné vers l'an 105."
+   "reponse_voix": "Réponse C : L'autruche !",
+   "bonus": "C'est le plus grand oiseau du monde."
   },
   {
    "theme": "Géographie",
-   "question": "Quelles sont les couleurs du drapeau italien ?",
+   "question": "Quelles montagnes séparent la France et l'Espagne ?",
    "options": [
-    "Vert, blanc, rouge",
-    "Bleu, blanc, rouge",
-    "Noir, rouge, jaune"
+    "Les Alpes",
+    "Les Pyrénées",
+    "Les Vosges"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Vert, blanc, rouge !",
-   "bonus": "On l'appelle il Tricolore."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Les Pyrénées !",
+   "bonus": "Andorre est nichée en plein milieu."
+  },
+  {
+   "theme": "Animaux",
+   "question": "À quelle famille appartient le dauphin ?",
+   "options": [
+    "Les poissons",
+    "Les reptiles",
+    "Les mammifères"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Les mammifères !",
+   "bonus": "Il respire de l'air par son évent."
   }
  ]
 }

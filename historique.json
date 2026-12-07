@@ -74,13 +74,13 @@
   "Qui a construit les pyramides de Gizeh ?",
   "Qui a créé le World Wide Web ?",
   "Quel pays a inventé le papier ?",
-  "Quelles sont les couleurs du drapeau italien ?"
+  "Quelles sont les couleurs du drapeau italien ?",
+  "Quel oiseau ne sait pas voler ?",
+  "Quelles montagnes séparent la France et l'Espagne ?",
+  "À quelle famille appartient le dauphin ?"
  ],
- "videos": 25,
+ "videos": 26,
  "themes_recents": [
-  "Records",
-  "Nourriture",
-  "Langue française",
   "Espace",
   "Sport",
   "Sciences",
@@ -89,6 +89,9 @@
   "Cinéma",
   "Langue française",
   "Art",
-  "Nourriture"
+  "Nourriture",
+  "Espace",
+  "Mythologie",
+  "Sciences"
  ]
 }
