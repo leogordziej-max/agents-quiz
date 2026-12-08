@@ -77,13 +77,13 @@
   "Quelles sont les couleurs du drapeau italien ?",
   "Quel oiseau ne sait pas voler ?",
   "Quelles montagnes séparent la France et l'Espagne ?",
-  "À quelle famille appartient le dauphin ?"
+  "À quelle famille appartient le dauphin ?",
+  "Combien de syllabes compte un alexandrin ?",
+  "Dans quel sport utilise-t-on un volant ?",
+  "Comment appelle-t-on le petit de la vache ?"
  ],
- "videos": 26,
+ "videos": 27,
  "themes_recents": [
-  "Espace",
-  "Sport",
-  "Sciences",
   "Corps humain",
   "Animaux",
   "Cinéma",
@@ -92,6 +92,9 @@
   "Nourriture",
   "Espace",
   "Mythologie",
-  "Sciences"
+  "Sciences",
+  "Histoire",
+  "Cinéma",
+  "Animaux"
  ]
 }
