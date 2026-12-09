@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-08T17:19:22",
+ "debut": "2026-12-09T17:41:39",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Histoire, Cinéma, Animaux",
-    "Évités (déjà faits récemment) : Langue française, Art, Nourriture, Espace, Mythologie, Sciences"
+    "Thèmes du jour : Nourriture, Langue française, Sport",
+    "Évités (déjà faits récemment) : Espace, Mythologie, Sciences, Histoire, Cinéma, Animaux"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (81 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (78 restantes)",
    "details": [
-    "Combien de syllabes compte un alexandrin ?",
-    "Dans quel sport utilise-t-on un volant ?",
-    "Comment appelle-t-on le petit de la vache ?"
+    "Combien de notes compte la gamme de do majeur ?",
+    "Quelle femme a reçu la première un prix Nobel ?",
+    "Bleu et jaune mélangés donnent…"
    ],
    "duree": 0.0
   },
@@ -40,35 +40,35 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.1 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.9 s",
    "details": [
     "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.46
+   "duree": 4.37
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.46,
+   "debut": 4.37,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_027.mp4",
+   "message": "Vidéo montée : quiz_028.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 22.88
+   "duree": 18.45
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 28.34,
+   "debut": 22.81,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.1 s",
+    "Durée 31.9 s",
     "Poids 3.7 Mo"
    ],
    "duree": 0.05
@@ -76,11 +76,11 @@
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 28.39,
+   "debut": 22.86,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-08_quiz_027.mp4",
+    "Fichier : tiktoks/2026-12-09_quiz_028.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_027.mp4",
- "duree_totale": 28.4,
+ "video": "quiz_028.mp4",
+ "duree_totale": 22.9,
  "quiz": [
   {
-   "theme": "Langue française",
-   "question": "Combien de syllabes compte un alexandrin ?",
+   "theme": "Musique",
+   "question": "Combien de notes compte la gamme de do majeur ?",
    "options": [
-    "Dix",
-    "Douze",
-    "Huit"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Douze !",
-   "bonus": "Le vers classique de Racine et Corneille."
-  },
-  {
-   "theme": "Sport",
-   "question": "Dans quel sport utilise-t-on un volant ?",
-   "options": [
-    "Le tennis",
-    "Le squash",
-    "Le badminton"
+    "Huit",
+    "Cinq",
+    "Sept"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Le badminton !",
-   "bonus": "Un volant peut dépasser 400 km/h."
+   "reponse_voix": "Réponse C : Sept !",
+   "bonus": "Do, ré, mi, fa, sol, la, si."
   },
   {
-   "theme": "Animaux",
-   "question": "Comment appelle-t-on le petit de la vache ?",
+   "theme": "Histoire",
+   "question": "Quelle femme a reçu la première un prix Nobel ?",
    "options": [
-    "Le veau",
-    "Le poulain",
-    "L'agneau"
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Marie Curie"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le veau !",
-   "bonus": "Le poulain, c'est le petit du cheval."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Marie Curie !",
+   "bonus": "Elle en a même reçu deux."
+  },
+  {
+   "theme": "Sciences",
+   "question": "Bleu et jaune mélangés donnent…",
+   "options": [
+    "Du violet",
+    "Du vert",
+    "De l'orange"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Du vert !",
+   "bonus": "Le violet, c'est bleu et rouge."
   }
  ]
 }

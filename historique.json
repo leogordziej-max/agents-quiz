@@ -80,13 +80,13 @@
   "À quelle famille appartient le dauphin ?",
   "Combien de syllabes compte un alexandrin ?",
   "Dans quel sport utilise-t-on un volant ?",
-  "Comment appelle-t-on le petit de la vache ?"
+  "Comment appelle-t-on le petit de la vache ?",
+  "Combien de notes compte la gamme de do majeur ?",
+  "Quelle femme a reçu la première un prix Nobel ?",
+  "Bleu et jaune mélangés donnent…"
  ],
- "videos": 27,
+ "videos": 28,
  "themes_recents": [
-  "Corps humain",
-  "Animaux",
-  "Cinéma",
   "Langue française",
   "Art",
   "Nourriture",
@@ -95,6 +95,9 @@
   "Sciences",
   "Histoire",
   "Cinéma",
-  "Animaux"
+  "Animaux",
+  "Nourriture",
+  "Langue française",
+  "Sport"
  ]
 }
