@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-09T17:41:39",
+ "debut": "2026-12-10T17:46:13",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Nourriture, Langue française, Sport",
-    "Évités (déjà faits récemment) : Espace, Mythologie, Sciences, Histoire, Cinéma, Animaux"
+    "Thèmes du jour : Mythologie, Sciences, Géographie",
+    "Évités (déjà faits récemment) : Histoire, Cinéma, Animaux, Nourriture, Langue française, Sport"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (78 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (75 restantes)",
    "details": [
-    "Combien de notes compte la gamme de do majeur ?",
-    "Quelle femme a reçu la première un prix Nobel ?",
-    "Bleu et jaune mélangés donnent…"
+    "Quelle mer borde Marseille ?",
+    "Quel instrument a 88 touches ?",
+    "Où se trouve le plus petit os du corps ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.9 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.3 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.37
+   "duree": 4.21
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.37,
+   "debut": 4.21,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_028.mp4",
+   "message": "Vidéo montée : quiz_029.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 18.45
+   "duree": 16.4
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 22.81,
+   "debut": 20.61,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.9 s",
+    "Durée 32.3 s",
     "Poids 3.7 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 22.86,
+   "debut": 20.65,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-09_quiz_028.mp4",
+    "Fichier : tiktoks/2026-12-10_quiz_029.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_028.mp4",
- "duree_totale": 22.9,
+ "video": "quiz_029.mp4",
+ "duree_totale": 20.7,
  "quiz": [
   {
+   "theme": "Géographie",
+   "question": "Quelle mer borde Marseille ?",
+   "options": [
+    "La Méditerranée",
+    "La Manche",
+    "La mer du Nord"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : La Méditerranée !",
+   "bonus": "Marseille a été fondée par des Grecs."
+  },
+  {
    "theme": "Musique",
-   "question": "Combien de notes compte la gamme de do majeur ?",
+   "question": "Quel instrument a 88 touches ?",
    "options": [
-    "Huit",
-    "Cinq",
-    "Sept"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Sept !",
-   "bonus": "Do, ré, mi, fa, sol, la, si."
-  },
-  {
-   "theme": "Histoire",
-   "question": "Quelle femme a reçu la première un prix Nobel ?",
-   "options": [
-    "Rosalind Franklin",
-    "Ada Lovelace",
-    "Marie Curie"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Marie Curie !",
-   "bonus": "Elle en a même reçu deux."
-  },
-  {
-   "theme": "Sciences",
-   "question": "Bleu et jaune mélangés donnent…",
-   "options": [
-    "Du violet",
-    "Du vert",
-    "De l'orange"
+    "L'orgue",
+    "Le piano",
+    "L'accordéon"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : Du vert !",
-   "bonus": "Le violet, c'est bleu et rouge."
+   "reponse_voix": "Réponse B : Le piano !",
+   "bonus": "52 touches blanches et 36 noires."
+  },
+  {
+   "theme": "Corps humain",
+   "question": "Où se trouve le plus petit os du corps ?",
+   "options": [
+    "Dans le pied",
+    "Dans l'oreille",
+    "Dans la main"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Dans l'oreille !",
+   "bonus": "Il s'appelle l'étrier."
   }
  ]
 }

@@ -83,13 +83,13 @@
   "Comment appelle-t-on le petit de la vache ?",
   "Combien de notes compte la gamme de do majeur ?",
   "Quelle femme a reçu la première un prix Nobel ?",
-  "Bleu et jaune mélangés donnent…"
+  "Bleu et jaune mélangés donnent…",
+  "Quelle mer borde Marseille ?",
+  "Quel instrument a 88 touches ?",
+  "Où se trouve le plus petit os du corps ?"
  ],
- "videos": 28,
+ "videos": 29,
  "themes_recents": [
-  "Langue française",
-  "Art",
-  "Nourriture",
   "Espace",
   "Mythologie",
   "Sciences",
@@ -98,6 +98,9 @@
   "Animaux",
   "Nourriture",
   "Langue française",
-  "Sport"
+  "Sport",
+  "Mythologie",
+  "Sciences",
+  "Géographie"
  ]
 }
