@@ -86,13 +86,13 @@
   "Bleu et jaune mélangés donnent…",
   "Quelle mer borde Marseille ?",
   "Quel instrument a 88 touches ?",
-  "Où se trouve le plus petit os du corps ?"
+  "Où se trouve le plus petit os du corps ?",
+  "Quel est le plus grand lac d'Afrique ?",
+  "Qui a peint La Nuit étoilée ?",
+  "Combien de travaux a accomplis Hercule ?"
  ],
- "videos": 29,
+ "videos": 30,
  "themes_recents": [
-  "Espace",
-  "Mythologie",
-  "Sciences",
   "Histoire",
   "Cinéma",
   "Animaux",
@@ -101,6 +101,9 @@
   "Sport",
   "Mythologie",
   "Sciences",
-  "Géographie"
+  "Géographie",
+  "Musique",
+  "Espace",
+  "Cinéma"
  ]
 }

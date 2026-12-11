@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-10T17:46:13",
+ "debut": "2026-12-11T17:42:23",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Mythologie, Sciences, Géographie",
-    "Évités (déjà faits récemment) : Histoire, Cinéma, Animaux, Nourriture, Langue française, Sport"
+    "Thèmes du jour : Musique, Espace, Cinéma",
+    "Évités (déjà faits récemment) : Nourriture, Langue française, Sport, Mythologie, Sciences, Géographie"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (75 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (72 restantes)",
    "details": [
-    "Quelle mer borde Marseille ?",
-    "Quel instrument a 88 touches ?",
-    "Où se trouve le plus petit os du corps ?"
+    "Quel est le plus grand lac d'Afrique ?",
+    "Qui a peint La Nuit étoilée ?",
+    "Combien de travaux a accomplis Hercule ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.3 s",
+   "message": "Voix, musique et bruitages prêts, durée 30.4 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.21
+   "duree": 5.65
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.21,
+   "debut": 5.65,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_029.mp4",
+   "message": "Vidéo montée : quiz_030.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 16.4
+   "duree": 22.29
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 20.61,
+   "debut": 27.94,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.3 s",
-    "Poids 3.7 Mo"
+    "Durée 30.4 s",
+    "Poids 3.5 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 20.65,
+   "debut": 27.99,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-10_quiz_029.mp4",
+    "Fichier : tiktoks/2026-12-11_quiz_030.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_029.mp4",
- "duree_totale": 20.7,
+ "video": "quiz_030.mp4",
+ "duree_totale": 28.0,
  "quiz": [
   {
    "theme": "Géographie",
-   "question": "Quelle mer borde Marseille ?",
+   "question": "Quel est le plus grand lac d'Afrique ?",
    "options": [
-    "La Méditerranée",
-    "La Manche",
-    "La mer du Nord"
+    "Le lac Victoria",
+    "Le Tanganyika",
+    "Le lac Malawi"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : La Méditerranée !",
-   "bonus": "Marseille a été fondée par des Grecs."
+   "reponse_voix": "Réponse A : Le lac Victoria !",
+   "bonus": "Il est partagé entre trois pays."
   },
   {
-   "theme": "Musique",
-   "question": "Quel instrument a 88 touches ?",
+   "theme": "Art",
+   "question": "Qui a peint La Nuit étoilée ?",
    "options": [
-    "L'orgue",
-    "Le piano",
-    "L'accordéon"
+    "Monet",
+    "Picasso",
+    "Van Gogh"
    ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Le piano !",
-   "bonus": "52 touches blanches et 36 noires."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Van Gogh !",
+   "bonus": "Peinte en 1889 à Saint-Rémy-de-Provence."
   },
   {
-   "theme": "Corps humain",
-   "question": "Où se trouve le plus petit os du corps ?",
+   "theme": "Mythologie",
+   "question": "Combien de travaux a accomplis Hercule ?",
    "options": [
-    "Dans le pied",
-    "Dans l'oreille",
-    "Dans la main"
+    "Sept",
+    "Douze",
+    "Dix"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : Dans l'oreille !",
-   "bonus": "Il s'appelle l'étrier."
+   "reponse_voix": "Réponse B : Douze !",
+   "bonus": "Héraclès, de son nom grec."
   }
  ]
 }
