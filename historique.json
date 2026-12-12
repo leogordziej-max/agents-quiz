@@ -89,13 +89,13 @@
   "Où se trouve le plus petit os du corps ?",
   "Quel est le plus grand lac d'Afrique ?",
   "Qui a peint La Nuit étoilée ?",
-  "Combien de travaux a accomplis Hercule ?"
+  "Combien de travaux a accomplis Hercule ?",
+  "Quel mur est tombé en 1989 ?",
+  "Quel héros grec avait un talon fragile ?",
+  "Qui a inventé le cinématographe ?"
  ],
- "videos": 30,
+ "videos": 31,
  "themes_recents": [
-  "Histoire",
-  "Cinéma",
-  "Animaux",
   "Nourriture",
   "Langue française",
   "Sport",
@@ -104,6 +104,9 @@
   "Géographie",
   "Musique",
   "Espace",
-  "Cinéma"
+  "Cinéma",
+  "Animaux",
+  "Corps humain",
+  "Art"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-11T17:42:23",
+ "debut": "2026-12-12T17:17:09",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Musique, Espace, Cinéma",
-    "Évités (déjà faits récemment) : Nourriture, Langue française, Sport, Mythologie, Sciences, Géographie"
+    "Thèmes du jour : Animaux, Corps humain, Art",
+    "Évités (déjà faits récemment) : Mythologie, Sciences, Géographie, Musique, Espace, Cinéma"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (72 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (69 restantes)",
    "details": [
-    "Quel est le plus grand lac d'Afrique ?",
-    "Qui a peint La Nuit étoilée ?",
-    "Combien de travaux a accomplis Hercule ?"
+    "Quel mur est tombé en 1989 ?",
+    "Quel héros grec avait un talon fragile ?",
+    "Qui a inventé le cinématographe ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 30.4 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.6 s",
    "details": [
     "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.65
+   "duree": 3.38
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.65,
+   "debut": 3.38,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_030.mp4",
+   "message": "Vidéo montée : quiz_031.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 22.29
+   "duree": 14.58
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 27.94,
+   "debut": 17.96,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 30.4 s",
-    "Poids 3.5 Mo"
+    "Durée 32.5 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 27.99,
+   "debut": 18.0,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-11_quiz_030.mp4",
+    "Fichier : tiktoks/2026-12-12_quiz_031.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_030.mp4",
- "duree_totale": 28.0,
+ "video": "quiz_031.mp4",
+ "duree_totale": 18.0,
  "quiz": [
   {
-   "theme": "Géographie",
-   "question": "Quel est le plus grand lac d'Afrique ?",
+   "theme": "Histoire",
+   "question": "Quel mur est tombé en 1989 ?",
    "options": [
-    "Le lac Victoria",
-    "Le Tanganyika",
-    "Le lac Malawi"
+    "Le mur de Berlin",
+    "La Grande Muraille",
+    "Le mur d'Hadrien"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Le lac Victoria !",
-   "bonus": "Il est partagé entre trois pays."
-  },
-  {
-   "theme": "Art",
-   "question": "Qui a peint La Nuit étoilée ?",
-   "options": [
-    "Monet",
-    "Picasso",
-    "Van Gogh"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Van Gogh !",
-   "bonus": "Peinte en 1889 à Saint-Rémy-de-Provence."
+   "reponse_voix": "Réponse A : Le mur de Berlin !",
+   "bonus": "C'était le 9 novembre 1989."
   },
   {
    "theme": "Mythologie",
-   "question": "Combien de travaux a accomplis Hercule ?",
+   "question": "Quel héros grec avait un talon fragile ?",
    "options": [
-    "Sept",
-    "Douze",
-    "Dix"
+    "Ulysse",
+    "Hercule",
+    "Achille"
    ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Douze !",
-   "bonus": "Héraclès, de son nom grec."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Achille !",
+   "bonus": "D'où l'expression « talon d'Achille »."
+  },
+  {
+   "theme": "Inventions",
+   "question": "Qui a inventé le cinématographe ?",
+   "options": [
+    "Les frères Lumière",
+    "Thomas Edison",
+    "Les frères Pathé"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Les frères Lumière !",
+   "bonus": "Première projection publique en 1895."
   }
  ]
 }
