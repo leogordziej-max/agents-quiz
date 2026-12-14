@@ -92,13 +92,13 @@
   "Combien de travaux a accomplis Hercule ?",
   "Quel mur est tombé en 1989 ?",
   "Quel héros grec avait un talon fragile ?",
-  "Qui a inventé le cinématographe ?"
+  "Qui a inventé le cinématographe ?",
+  "Quelle langue parle-t-on surtout au Brésil ?",
+  "Quel gaz est le plus abondant dans l'air ?",
+  "Combien de trous sur un parcours de golf classique ?"
  ],
- "videos": 31,
+ "videos": 32,
  "themes_recents": [
-  "Nourriture",
-  "Langue française",
-  "Sport",
   "Mythologie",
   "Sciences",
   "Géographie",
@@ -107,6 +107,9 @@
   "Cinéma",
   "Animaux",
   "Corps humain",
-  "Art"
+  "Art",
+  "Sciences",
+  "Nourriture",
+  "Histoire"
  ]
 }

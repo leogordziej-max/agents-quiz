@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-12T17:17:09",
+ "debut": "2026-12-14T06:25:21",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Animaux, Corps humain, Art",
-    "Évités (déjà faits récemment) : Mythologie, Sciences, Géographie, Musique, Espace, Cinéma"
+    "Thèmes du jour : Sciences, Nourriture, Histoire",
+    "Évités (déjà faits récemment) : Musique, Espace, Cinéma, Animaux, Corps humain, Art"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (69 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (66 restantes)",
    "details": [
-    "Quel mur est tombé en 1989 ?",
-    "Quel héros grec avait un talon fragile ?",
-    "Qui a inventé le cinématographe ?"
+    "Quelle langue parle-t-on surtout au Brésil ?",
+    "Quel gaz est le plus abondant dans l'air ?",
+    "Combien de trous sur un parcours de golf classique ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.6 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.2 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 3.38
+   "duree": 5.72
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 3.38,
+   "debut": 5.72,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_031.mp4",
+   "message": "Vidéo montée : quiz_032.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 14.58
+   "duree": 23.21
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 17.96,
+   "debut": 28.93,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.5 s",
-    "Poids 3.8 Mo"
+    "Durée 32.2 s",
+    "Poids 3.7 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 18.0,
+   "debut": 28.98,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-12_quiz_031.mp4",
+    "Fichier : tiktoks/2026-12-14_quiz_032.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_031.mp4",
- "duree_totale": 18.0,
+ "video": "quiz_032.mp4",
+ "duree_totale": 29.0,
  "quiz": [
   {
-   "theme": "Histoire",
-   "question": "Quel mur est tombé en 1989 ?",
+   "theme": "Géographie",
+   "question": "Quelle langue parle-t-on surtout au Brésil ?",
    "options": [
-    "Le mur de Berlin",
-    "La Grande Muraille",
-    "Le mur d'Hadrien"
+    "Le portugais",
+    "L'espagnol",
+    "Le brésilien"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Le mur de Berlin !",
-   "bonus": "C'était le 9 novembre 1989."
+   "reponse_voix": "Réponse A : Le portugais !",
+   "bonus": "Le Brésil fut une colonie portugaise."
   },
   {
-   "theme": "Mythologie",
-   "question": "Quel héros grec avait un talon fragile ?",
+   "theme": "Sciences",
+   "question": "Quel gaz est le plus abondant dans l'air ?",
    "options": [
-    "Ulysse",
-    "Hercule",
-    "Achille"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Achille !",
-   "bonus": "D'où l'expression « talon d'Achille »."
-  },
-  {
-   "theme": "Inventions",
-   "question": "Qui a inventé le cinématographe ?",
-   "options": [
-    "Les frères Lumière",
-    "Thomas Edison",
-    "Les frères Pathé"
+    "L'azote",
+    "L'oxygène",
+    "Le CO2"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Les frères Lumière !",
-   "bonus": "Première projection publique en 1895."
+   "reponse_voix": "Réponse A : L'azote !",
+   "bonus": "Environ 78 % de l'air."
+  },
+  {
+   "theme": "Sport",
+   "question": "Combien de trous sur un parcours de golf classique ?",
+   "options": [
+    "18",
+    "9",
+    "12"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : 18 !",
+   "bonus": "Le golf moderne est né en Écosse."
   }
  ]
 }
