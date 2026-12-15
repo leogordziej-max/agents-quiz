@@ -95,13 +95,13 @@
   "Qui a inventé le cinématographe ?",
   "Quelle langue parle-t-on surtout au Brésil ?",
   "Quel gaz est le plus abondant dans l'air ?",
-  "Combien de trous sur un parcours de golf classique ?"
+  "Combien de trous sur un parcours de golf classique ?",
+  "Quel animal est célèbre pour changer de couleur ?",
+  "Quelle course cycliste a le célèbre maillot jaune ?",
+  "Quelle est la monnaie du Japon ?"
  ],
- "videos": 32,
+ "videos": 33,
  "themes_recents": [
-  "Mythologie",
-  "Sciences",
-  "Géographie",
   "Musique",
   "Espace",
   "Cinéma",
@@ -110,6 +110,9 @@
   "Art",
   "Sciences",
   "Nourriture",
-  "Histoire"
+  "Histoire",
+  "Inventions",
+  "Espace",
+  "Cinéma"
  ]
 }

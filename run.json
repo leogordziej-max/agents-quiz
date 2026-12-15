@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-14T06:25:21",
+ "debut": "2026-12-15T12:40:17",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Sciences, Nourriture, Histoire",
-    "Évités (déjà faits récemment) : Musique, Espace, Cinéma, Animaux, Corps humain, Art"
+    "Thèmes du jour : Inventions, Espace, Cinéma",
+    "Évités (déjà faits récemment) : Animaux, Corps humain, Art, Sciences, Nourriture, Histoire"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (66 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (63 restantes)",
    "details": [
-    "Quelle langue parle-t-on surtout au Brésil ?",
-    "Quel gaz est le plus abondant dans l'air ?",
-    "Combien de trous sur un parcours de golf classique ?"
+    "Quel animal est célèbre pour changer de couleur ?",
+    "Quelle course cycliste a le célèbre maillot jaune ?",
+    "Quelle est la monnaie du Japon ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.2 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.0 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.72
+   "duree": 5.21
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.72,
+   "debut": 5.21,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_032.mp4",
+   "message": "Vidéo montée : quiz_033.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 23.21
+   "duree": 19.94
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 28.93,
+   "debut": 25.14,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.2 s",
-    "Poids 3.7 Mo"
+    "Durée 32.9 s",
+    "Poids 3.8 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 28.98,
+   "debut": 25.19,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-14_quiz_032.mp4",
+    "Fichier : tiktoks/2026-12-15_quiz_033.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_032.mp4",
- "duree_totale": 29.0,
+ "video": "quiz_033.mp4",
+ "duree_totale": 25.2,
  "quiz": [
   {
-   "theme": "Géographie",
-   "question": "Quelle langue parle-t-on surtout au Brésil ?",
+   "theme": "Animaux",
+   "question": "Quel animal est célèbre pour changer de couleur ?",
    "options": [
-    "Le portugais",
-    "L'espagnol",
-    "Le brésilien"
+    "Le caméléon",
+    "La tortue",
+    "Le crocodile"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Le portugais !",
-   "bonus": "Le Brésil fut une colonie portugaise."
-  },
-  {
-   "theme": "Sciences",
-   "question": "Quel gaz est le plus abondant dans l'air ?",
-   "options": [
-    "L'azote",
-    "L'oxygène",
-    "Le CO2"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : L'azote !",
-   "bonus": "Environ 78 % de l'air."
+   "reponse_voix": "Réponse A : Le caméléon !",
+   "bonus": "Il le fait surtout pour communiquer."
   },
   {
    "theme": "Sport",
-   "question": "Combien de trous sur un parcours de golf classique ?",
+   "question": "Quelle course cycliste a le célèbre maillot jaune ?",
    "options": [
-    "18",
-    "9",
-    "12"
+    "Le Giro",
+    "La Vuelta",
+    "Le Tour de France"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Le Tour de France !",
+   "bonus": "Le premier Tour date de 1903."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Quelle est la monnaie du Japon ?",
+   "options": [
+    "Le yen",
+    "Le yuan",
+    "Le won"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : 18 !",
-   "bonus": "Le golf moderne est né en Écosse."
+   "reponse_voix": "Réponse A : Le yen !",
+   "bonus": "Le yuan est chinois, le won coréen."
   }
  ]
 }
