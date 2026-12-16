@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-16T07:42:29",
+ "debut": "2026-12-16T23:02:22",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Langue française, Sport, Records",
-    "Évités (déjà faits récemment) : Sciences, Nourriture, Histoire, Inventions, Espace, Cinéma"
+    "Thèmes du jour : Nourriture, Animaux, Géographie",
+    "Évités (déjà faits récemment) : Inventions, Espace, Cinéma, Langue française, Sport, Records"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (60 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (57 restantes)",
    "details": [
-    "Qui a été le premier homme dans l'espace ?",
-    "Qui a peint Guernica ?",
-    "Quel chiffre romain vaut 10 ?"
+    "Qui a réussi le premier vol motorisé en 1903 ?",
+    "Où a eu lieu le Débarquement du 6 juin 1944 ?",
+    "Quel sorcier a pour ennemi Voldemort ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 30.7 s",
+   "message": "Voix, musique et bruitages prêts, durée 34.4 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.27
+   "duree": 4.54
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.27,
+   "debut": 4.54,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_034.mp4",
+   "message": "Vidéo montée : quiz_035.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 20.47
+   "duree": 20.3
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 25.75,
+   "debut": 24.84,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 30.7 s",
-    "Poids 3.6 Mo"
+    "Durée 34.3 s",
+    "Poids 4.1 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 25.8,
+   "debut": 24.89,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-16_quiz_034.mp4",
+    "Fichier : tiktoks/2026-12-16_quiz_035.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_034.mp4",
- "duree_totale": 25.8,
+ "video": "quiz_035.mp4",
+ "duree_totale": 24.9,
  "quiz": [
   {
-   "theme": "Espace",
-   "question": "Qui a été le premier homme dans l'espace ?",
+   "theme": "Inventions",
+   "question": "Qui a réussi le premier vol motorisé en 1903 ?",
    "options": [
-    "Youri Gagarine",
-    "Neil Armstrong",
-    "Buzz Aldrin"
+    "Les frères Lumière",
+    "Les Montgolfier",
+    "Les frères Wright"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Youri Gagarine !",
-   "bonus": "C'était le 12 avril 1961."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Les frères Wright !",
+   "bonus": "Le premier vol a duré 12 secondes."
   },
   {
-   "theme": "Art",
-   "question": "Qui a peint Guernica ?",
+   "theme": "Histoire",
+   "question": "Où a eu lieu le Débarquement du 6 juin 1944 ?",
    "options": [
-    "Picasso",
-    "Dalí",
-    "Miró"
+    "En Bretagne",
+    "En Normandie",
+    "En Provence"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Picasso !",
-   "bonus": "Il dénonce un bombardement de 1937."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : En Normandie !",
+   "bonus": "Un autre a eu lieu en Provence en août 1944."
   },
   {
-   "theme": "Records",
-   "question": "Quel chiffre romain vaut 10 ?",
+   "theme": "Cinéma",
+   "question": "Quel sorcier a pour ennemi Voldemort ?",
    "options": [
-    "X",
-    "V",
-    "L"
+    "Harry Potter",
+    "Merlin",
+    "Gandalf"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : X !",
-   "bonus": "V vaut 5 et L vaut 50."
+   "reponse_voix": "Réponse A : Harry Potter !",
+   "bonus": "Le premier livre est sorti en 1997."
   }
  ]
 }

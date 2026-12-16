@@ -101,13 +101,13 @@
   "Quelle est la monnaie du Japon ?",
   "Qui a été le premier homme dans l'espace ?",
   "Qui a peint Guernica ?",
-  "Quel chiffre romain vaut 10 ?"
+  "Quel chiffre romain vaut 10 ?",
+  "Qui a réussi le premier vol motorisé en 1903 ?",
+  "Où a eu lieu le Débarquement du 6 juin 1944 ?",
+  "Quel sorcier a pour ennemi Voldemort ?"
  ],
- "videos": 34,
+ "videos": 35,
  "themes_recents": [
-  "Animaux",
-  "Corps humain",
-  "Art",
   "Sciences",
   "Nourriture",
   "Histoire",
@@ -116,6 +116,9 @@
   "Cinéma",
   "Langue française",
   "Sport",
-  "Records"
+  "Records",
+  "Nourriture",
+  "Animaux",
+  "Géographie"
  ]
 }
