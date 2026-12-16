@@ -98,13 +98,13 @@
   "Combien de trous sur un parcours de golf classique ?",
   "Quel animal est célèbre pour changer de couleur ?",
   "Quelle course cycliste a le célèbre maillot jaune ?",
-  "Quelle est la monnaie du Japon ?"
+  "Quelle est la monnaie du Japon ?",
+  "Qui a été le premier homme dans l'espace ?",
+  "Qui a peint Guernica ?",
+  "Quel chiffre romain vaut 10 ?"
  ],
- "videos": 33,
+ "videos": 34,
  "themes_recents": [
-  "Musique",
-  "Espace",
-  "Cinéma",
   "Animaux",
   "Corps humain",
   "Art",
@@ -113,6 +113,9 @@
   "Histoire",
   "Inventions",
   "Espace",
-  "Cinéma"
+  "Cinéma",
+  "Langue française",
+  "Sport",
+  "Records"
  ]
 }

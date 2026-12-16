@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-15T12:40:17",
+ "debut": "2026-12-16T07:42:29",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Inventions, Espace, Cinéma",
-    "Évités (déjà faits récemment) : Animaux, Corps humain, Art, Sciences, Nourriture, Histoire"
+    "Thèmes du jour : Langue française, Sport, Records",
+    "Évités (déjà faits récemment) : Sciences, Nourriture, Histoire, Inventions, Espace, Cinéma"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (63 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (60 restantes)",
    "details": [
-    "Quel animal est célèbre pour changer de couleur ?",
-    "Quelle course cycliste a le célèbre maillot jaune ?",
-    "Quelle est la monnaie du Japon ?"
+    "Qui a été le premier homme dans l'espace ?",
+    "Qui a peint Guernica ?",
+    "Quel chiffre romain vaut 10 ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 33.0 s",
+   "message": "Voix, musique et bruitages prêts, durée 30.7 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.21
+   "duree": 5.27
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.21,
+   "debut": 5.27,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_033.mp4",
+   "message": "Vidéo montée : quiz_034.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 19.94
+   "duree": 20.47
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 25.14,
+   "debut": 25.75,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.9 s",
-    "Poids 3.8 Mo"
+    "Durée 30.7 s",
+    "Poids 3.6 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 25.19,
+   "debut": 25.8,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-15_quiz_033.mp4",
+    "Fichier : tiktoks/2026-12-16_quiz_034.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_033.mp4",
- "duree_totale": 25.2,
+ "video": "quiz_034.mp4",
+ "duree_totale": 25.8,
  "quiz": [
   {
-   "theme": "Animaux",
-   "question": "Quel animal est célèbre pour changer de couleur ?",
+   "theme": "Espace",
+   "question": "Qui a été le premier homme dans l'espace ?",
    "options": [
-    "Le caméléon",
-    "La tortue",
-    "Le crocodile"
+    "Youri Gagarine",
+    "Neil Armstrong",
+    "Buzz Aldrin"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Le caméléon !",
-   "bonus": "Il le fait surtout pour communiquer."
+   "reponse_voix": "Réponse A : Youri Gagarine !",
+   "bonus": "C'était le 12 avril 1961."
   },
   {
-   "theme": "Sport",
-   "question": "Quelle course cycliste a le célèbre maillot jaune ?",
+   "theme": "Art",
+   "question": "Qui a peint Guernica ?",
    "options": [
-    "Le Giro",
-    "La Vuelta",
-    "Le Tour de France"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Le Tour de France !",
-   "bonus": "Le premier Tour date de 1903."
-  },
-  {
-   "theme": "Géographie",
-   "question": "Quelle est la monnaie du Japon ?",
-   "options": [
-    "Le yen",
-    "Le yuan",
-    "Le won"
+    "Picasso",
+    "Dalí",
+    "Miró"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Le yen !",
-   "bonus": "Le yuan est chinois, le won coréen."
+   "reponse_voix": "Réponse A : Picasso !",
+   "bonus": "Il dénonce un bombardement de 1937."
+  },
+  {
+   "theme": "Records",
+   "question": "Quel chiffre romain vaut 10 ?",
+   "options": [
+    "X",
+    "V",
+    "L"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : X !",
+   "bonus": "V vaut 5 et L vaut 50."
   }
  ]
 }
