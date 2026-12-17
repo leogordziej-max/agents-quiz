@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-16T23:02:22",
+ "debut": "2026-12-17T20:33:31",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Nourriture, Animaux, Géographie",
-    "Évités (déjà faits récemment) : Inventions, Espace, Cinéma, Langue française, Sport, Records"
+    "Thèmes du jour : Histoire, Cinéma, Musique",
+    "Évités (déjà faits récemment) : Langue française, Sport, Records, Nourriture, Animaux, Géographie"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (57 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (54 restantes)",
    "details": [
-    "Qui a réussi le premier vol motorisé en 1903 ?",
-    "Où a eu lieu le Débarquement du 6 juin 1944 ?",
-    "Quel sorcier a pour ennemi Voldemort ?"
+    "Combien de chromosomes a un être humain ?",
+    "Quelle est la formule chimique de l'eau ?",
+    "Quel insecte fabrique le miel ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 34.4 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.7 s",
    "details": [
     "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.54
+   "duree": 5.55
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.54,
+   "debut": 5.55,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_035.mp4",
+   "message": "Vidéo montée : quiz_036.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 20.3
+   "duree": 21.75
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 24.84,
+   "debut": 27.3,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 34.3 s",
-    "Poids 4.1 Mo"
+    "Durée 31.7 s",
+    "Poids 3.6 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.06
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 24.89,
+   "debut": 27.35,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-16_quiz_035.mp4",
+    "Fichier : tiktoks/2026-12-17_quiz_036.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_035.mp4",
- "duree_totale": 24.9,
+ "video": "quiz_036.mp4",
+ "duree_totale": 27.4,
  "quiz": [
   {
-   "theme": "Inventions",
-   "question": "Qui a réussi le premier vol motorisé en 1903 ?",
+   "theme": "Sciences",
+   "question": "Combien de chromosomes a un être humain ?",
    "options": [
-    "Les frères Lumière",
-    "Les Montgolfier",
-    "Les frères Wright"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Les frères Wright !",
-   "bonus": "Le premier vol a duré 12 secondes."
-  },
-  {
-   "theme": "Histoire",
-   "question": "Où a eu lieu le Débarquement du 6 juin 1944 ?",
-   "options": [
-    "En Bretagne",
-    "En Normandie",
-    "En Provence"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : En Normandie !",
-   "bonus": "Un autre a eu lieu en Provence en août 1944."
-  },
-  {
-   "theme": "Cinéma",
-   "question": "Quel sorcier a pour ennemi Voldemort ?",
-   "options": [
-    "Harry Potter",
-    "Merlin",
-    "Gandalf"
+    "46",
+    "23",
+    "48"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Harry Potter !",
-   "bonus": "Le premier livre est sorti en 1997."
+   "reponse_voix": "Réponse A : 46 !",
+   "bonus": "Soit 23 paires."
+  },
+  {
+   "theme": "Sciences",
+   "question": "Quelle est la formule chimique de l'eau ?",
+   "options": [
+    "CO2",
+    "H2O",
+    "O2"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : H2O !",
+   "bonus": "Deux atomes d'hydrogène, un d'oxygène."
+  },
+  {
+   "theme": "Animaux",
+   "question": "Quel insecte fabrique le miel ?",
+   "options": [
+    "La guêpe",
+    "Le papillon",
+    "L'abeille"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : L'abeille !",
+   "bonus": "Une ruche peut compter 50 000 abeilles."
   }
  ]
 }

@@ -104,13 +104,13 @@
   "Quel chiffre romain vaut 10 ?",
   "Qui a réussi le premier vol motorisé en 1903 ?",
   "Où a eu lieu le Débarquement du 6 juin 1944 ?",
-  "Quel sorcier a pour ennemi Voldemort ?"
+  "Quel sorcier a pour ennemi Voldemort ?",
+  "Combien de chromosomes a un être humain ?",
+  "Quelle est la formule chimique de l'eau ?",
+  "Quel insecte fabrique le miel ?"
  ],
- "videos": 35,
+ "videos": 36,
  "themes_recents": [
-  "Sciences",
-  "Nourriture",
-  "Histoire",
   "Inventions",
   "Espace",
   "Cinéma",
@@ -119,6 +119,9 @@
   "Records",
   "Nourriture",
   "Animaux",
-  "Géographie"
+  "Géographie",
+  "Histoire",
+  "Cinéma",
+  "Musique"
  ]
 }
