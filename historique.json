@@ -107,13 +107,13 @@
   "Quel sorcier a pour ennemi Voldemort ?",
   "Combien de chromosomes a un être humain ?",
   "Quelle est la formule chimique de l'eau ?",
-  "Quel insecte fabrique le miel ?"
+  "Quel insecte fabrique le miel ?",
+  "Quel métal est liquide à température ambiante ?",
+  "Quelle reine a été guillotinée en 1793 ?",
+  "Quelle ville est surnommée la Grosse Pomme ?"
  ],
- "videos": 36,
+ "videos": 37,
  "themes_recents": [
-  "Inventions",
-  "Espace",
-  "Cinéma",
   "Langue française",
   "Sport",
   "Records",
@@ -122,6 +122,9 @@
   "Géographie",
   "Histoire",
   "Cinéma",
-  "Musique"
+  "Musique",
+  "Espace",
+  "Sport",
+  "Langue française"
  ]
 }

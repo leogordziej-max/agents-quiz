@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-17T20:33:31",
+ "debut": "2026-12-18T20:30:32",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Histoire, Cinéma, Musique",
-    "Évités (déjà faits récemment) : Langue française, Sport, Records, Nourriture, Animaux, Géographie"
+    "Thèmes du jour : Espace, Sport, Langue française",
+    "Évités (déjà faits récemment) : Nourriture, Animaux, Géographie, Histoire, Cinéma, Musique"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (54 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (51 restantes)",
    "details": [
-    "Combien de chromosomes a un être humain ?",
-    "Quelle est la formule chimique de l'eau ?",
-    "Quel insecte fabrique le miel ?"
+    "Quel métal est liquide à température ambiante ?",
+    "Quelle reine a été guillotinée en 1793 ?",
+    "Quelle ville est surnommée la Grosse Pomme ?"
    ],
    "duree": 0.0
   },
@@ -40,9 +40,9 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.7 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.5 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
@@ -53,34 +53,34 @@
    "role": "Montage",
    "debut": 5.55,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_036.mp4",
+   "message": "Vidéo montée : quiz_037.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 21.75
+   "duree": 23.94
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 27.3,
+   "debut": 29.48,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.7 s",
-    "Poids 3.6 Mo"
+    "Durée 33.5 s",
+    "Poids 3.9 Mo"
    ],
    "duree": 0.06
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 27.35,
+   "debut": 29.54,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-17_quiz_036.mp4",
+    "Fichier : tiktoks/2026-12-18_quiz_037.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_036.mp4",
- "duree_totale": 27.4,
+ "video": "quiz_037.mp4",
+ "duree_totale": 29.5,
  "quiz": [
   {
    "theme": "Sciences",
-   "question": "Combien de chromosomes a un être humain ?",
+   "question": "Quel métal est liquide à température ambiante ?",
    "options": [
-    "46",
-    "23",
-    "48"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : 46 !",
-   "bonus": "Soit 23 paires."
-  },
-  {
-   "theme": "Sciences",
-   "question": "Quelle est la formule chimique de l'eau ?",
-   "options": [
-    "CO2",
-    "H2O",
-    "O2"
+    "Le plomb",
+    "Le mercure",
+    "L'étain"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : H2O !",
-   "bonus": "Deux atomes d'hydrogène, un d'oxygène."
+   "reponse_voix": "Réponse B : Le mercure !",
+   "bonus": "Son symbole chimique est Hg."
   },
   {
-   "theme": "Animaux",
-   "question": "Quel insecte fabrique le miel ?",
+   "theme": "Histoire",
+   "question": "Quelle reine a été guillotinée en 1793 ?",
    "options": [
-    "La guêpe",
-    "Le papillon",
-    "L'abeille"
+    "Catherine de Médicis",
+    "Anne d'Autriche",
+    "Marie-Antoinette"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : L'abeille !",
-   "bonus": "Une ruche peut compter 50 000 abeilles."
+   "reponse_voix": "Réponse C : Marie-Antoinette !",
+   "bonus": "Elle était née à Vienne, en Autriche."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Quelle ville est surnommée la Grosse Pomme ?",
+   "options": [
+    "Chicago",
+    "Los Angeles",
+    "New York"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : New York !",
+   "bonus": "« The Big Apple » en anglais."
   }
  ]
 }
