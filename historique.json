@@ -110,13 +110,13 @@
   "Quel insecte fabrique le miel ?",
   "Quel métal est liquide à température ambiante ?",
   "Quelle reine a été guillotinée en 1793 ?",
-  "Quelle ville est surnommée la Grosse Pomme ?"
+  "Quelle ville est surnommée la Grosse Pomme ?",
+  "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+  "Quel animal a le plus long cou ?",
+  "Qui a écrit Les Misérables ?"
  ],
- "videos": 37,
+ "videos": 38,
  "themes_recents": [
-  "Langue française",
-  "Sport",
-  "Records",
   "Nourriture",
   "Animaux",
   "Géographie",
@@ -125,6 +125,9 @@
   "Musique",
   "Espace",
   "Sport",
-  "Langue française"
+  "Langue française",
+  "Inventions",
+  "Animaux",
+  "Mythologie"
  ]
 }

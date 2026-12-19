@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-18T20:30:32",
+ "debut": "2026-12-19T19:50:06",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Espace, Sport, Langue française",
-    "Évités (déjà faits récemment) : Nourriture, Animaux, Géographie, Histoire, Cinéma, Musique"
+    "Thèmes du jour : Inventions, Animaux, Mythologie",
+    "Évités (déjà faits récemment) : Histoire, Cinéma, Musique, Espace, Sport, Langue française"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (51 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (48 restantes)",
    "details": [
-    "Quel métal est liquide à température ambiante ?",
-    "Quelle reine a été guillotinée en 1793 ?",
-    "Quelle ville est surnommée la Grosse Pomme ?"
+    "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+    "Quel animal a le plus long cou ?",
+    "Qui a écrit Les Misérables ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 33.5 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.5 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.55
+   "duree": 5.99
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.55,
+   "debut": 5.99,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_037.mp4",
+   "message": "Vidéo montée : quiz_038.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 23.94
+   "duree": 24.53
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 29.48,
+   "debut": 30.52,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 33.5 s",
-    "Poids 3.9 Mo"
+    "Durée 32.5 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.06
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 29.54,
+   "debut": 30.57,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-18_quiz_037.mp4",
+    "Fichier : tiktoks/2026-12-19_quiz_038.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_037.mp4",
- "duree_totale": 29.5,
+ "video": "quiz_038.mp4",
+ "duree_totale": 30.6,
  "quiz": [
   {
-   "theme": "Sciences",
-   "question": "Quel métal est liquide à température ambiante ?",
+   "theme": "Histoire",
+   "question": "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
    "options": [
-    "Le plomb",
-    "Le mercure",
-    "L'étain"
+    "1889",
+    "1900",
+    "1870"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : 1889 !",
+   "bonus": "Pour l'Exposition universelle de Paris."
+  },
+  {
+   "theme": "Animaux",
+   "question": "Quel animal a le plus long cou ?",
+   "options": [
+    "L'autruche",
+    "La girafe",
+    "Le chameau"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : Le mercure !",
-   "bonus": "Son symbole chimique est Hg."
+   "reponse_voix": "Réponse B : La girafe !",
+   "bonus": "Elle n'a que 7 vertèbres au cou, comme nous."
   },
   {
-   "theme": "Histoire",
-   "question": "Quelle reine a été guillotinée en 1793 ?",
+   "theme": "Littérature",
+   "question": "Qui a écrit Les Misérables ?",
    "options": [
-    "Catherine de Médicis",
-    "Anne d'Autriche",
-    "Marie-Antoinette"
+    "Émile Zola",
+    "Balzac",
+    "Victor Hugo"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Marie-Antoinette !",
-   "bonus": "Elle était née à Vienne, en Autriche."
-  },
-  {
-   "theme": "Géographie",
-   "question": "Quelle ville est surnommée la Grosse Pomme ?",
-   "options": [
-    "Chicago",
-    "Los Angeles",
-    "New York"
-   ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : New York !",
-   "bonus": "« The Big Apple » en anglais."
+   "reponse_voix": "Réponse C : Victor Hugo !",
+   "bonus": "Le roman est publié en 1862."
   }
  ]
 }
