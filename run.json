@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-19T19:50:06",
+ "debut": "2026-12-20T20:01:40",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Inventions, Animaux, Mythologie",
-    "Évités (déjà faits récemment) : Histoire, Cinéma, Musique, Espace, Sport, Langue française"
+    "Thèmes du jour : Art, Géographie, Sciences",
+    "Évités (déjà faits récemment) : Espace, Sport, Langue française, Inventions, Animaux, Mythologie"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (48 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (45 restantes)",
    "details": [
-    "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
-    "Quel animal a le plus long cou ?",
-    "Qui a écrit Les Misérables ?"
+    "Quel est le symbole chimique du fer ?",
+    "Quel organe produit l'insuline ?",
+    "Qui a composé Les Quatre Saisons ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.5 s",
+   "message": "Voix, musique et bruitages prêts, durée 30.3 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.99
+   "duree": 4.16
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.99,
+   "debut": 4.16,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_038.mp4",
+   "message": "Vidéo montée : quiz_039.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 24.53
+   "duree": 16.53
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 30.52,
+   "debut": 20.69,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.5 s",
-    "Poids 3.8 Mo"
+    "Durée 30.3 s",
+    "Poids 3.5 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 30.57,
+   "debut": 20.73,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-19_quiz_038.mp4",
+    "Fichier : tiktoks/2026-12-20_quiz_039.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_038.mp4",
- "duree_totale": 30.6,
+ "video": "quiz_039.mp4",
+ "duree_totale": 20.7,
  "quiz": [
   {
-   "theme": "Histoire",
-   "question": "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
+   "theme": "Sciences",
+   "question": "Quel est le symbole chimique du fer ?",
    "options": [
-    "1889",
-    "1900",
-    "1870"
+    "Fe",
+    "Fr",
+    "F"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : 1889 !",
-   "bonus": "Pour l'Exposition universelle de Paris."
+   "reponse_voix": "Réponse A : Fe !",
+   "bonus": "Du latin ferrum."
   },
   {
-   "theme": "Animaux",
-   "question": "Quel animal a le plus long cou ?",
+   "theme": "Sciences",
+   "question": "Quel organe produit l'insuline ?",
    "options": [
-    "L'autruche",
-    "La girafe",
-    "Le chameau"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : La girafe !",
-   "bonus": "Elle n'a que 7 vertèbres au cou, comme nous."
-  },
-  {
-   "theme": "Littérature",
-   "question": "Qui a écrit Les Misérables ?",
-   "options": [
-    "Émile Zola",
-    "Balzac",
-    "Victor Hugo"
+    "Le foie",
+    "Les reins",
+    "Le pancréas"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Victor Hugo !",
-   "bonus": "Le roman est publié en 1862."
+   "reponse_voix": "Réponse C : Le pancréas !",
+   "bonus": "Elle régule le sucre dans le sang."
+  },
+  {
+   "theme": "Musique",
+   "question": "Qui a composé Les Quatre Saisons ?",
+   "options": [
+    "Vivaldi",
+    "Bach",
+    "Mozart"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Vivaldi !",
+   "bonus": "Vivaldi était aussi prêtre."
   }
  ]
 }

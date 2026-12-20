@@ -113,13 +113,13 @@
   "Quelle ville est surnommée la Grosse Pomme ?",
   "En quelle année la tour Eiffel a-t-elle été inaugurée ?",
   "Quel animal a le plus long cou ?",
-  "Qui a écrit Les Misérables ?"
+  "Qui a écrit Les Misérables ?",
+  "Quel est le symbole chimique du fer ?",
+  "Quel organe produit l'insuline ?",
+  "Qui a composé Les Quatre Saisons ?"
  ],
- "videos": 38,
+ "videos": 39,
  "themes_recents": [
-  "Nourriture",
-  "Animaux",
-  "Géographie",
   "Histoire",
   "Cinéma",
   "Musique",
@@ -128,6 +128,9 @@
   "Langue française",
   "Inventions",
   "Animaux",
-  "Mythologie"
+  "Mythologie",
+  "Art",
+  "Géographie",
+  "Sciences"
  ]
 }
