@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-20T20:01:40",
+ "debut": "2026-12-21T23:00:37",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Art, Géographie, Sciences",
-    "Évités (déjà faits récemment) : Espace, Sport, Langue française, Inventions, Animaux, Mythologie"
+    "Thèmes du jour : Corps humain, Musique, Nourriture",
+    "Évités (déjà faits récemment) : Inventions, Animaux, Mythologie, Art, Géographie, Sciences"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (45 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (42 restantes)",
    "details": [
-    "Quel est le symbole chimique du fer ?",
-    "Quel organe produit l'insuline ?",
-    "Qui a composé Les Quatre Saisons ?"
+    "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+    "Qui a mis au point le vaccin contre la rage ?",
+    "Quelle est la plus grande planète du système solaire ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 30.3 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.8 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.16
+   "duree": 5.45
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.16,
+   "debut": 5.45,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_039.mp4",
+   "message": "Vidéo montée : quiz_040.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 16.53
+   "duree": 25.14
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 20.69,
+   "debut": 30.59,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 30.3 s",
-    "Poids 3.5 Mo"
+    "Durée 33.8 s",
+    "Poids 4.0 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 20.73,
+   "debut": 30.65,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-20_quiz_039.mp4",
+    "Fichier : tiktoks/2026-12-21_quiz_040.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_039.mp4",
- "duree_totale": 20.7,
+ "video": "quiz_040.mp4",
+ "duree_totale": 30.6,
  "quiz": [
   {
    "theme": "Sciences",
-   "question": "Quel est le symbole chimique du fer ?",
+   "question": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
    "options": [
-    "Fe",
-    "Fr",
-    "F"
+    "Le CO2",
+    "L'oxygène",
+    "L'azote"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Fe !",
-   "bonus": "Du latin ferrum."
+   "reponse_voix": "Réponse A : Le CO2 !",
+   "bonus": "Et elles rejettent de l'oxygène."
   },
   {
    "theme": "Sciences",
-   "question": "Quel organe produit l'insuline ?",
+   "question": "Qui a mis au point le vaccin contre la rage ?",
    "options": [
-    "Le foie",
-    "Les reins",
-    "Le pancréas"
+    "Marie Curie",
+    "Louis Pasteur",
+    "Robert Koch"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Le pancréas !",
-   "bonus": "Elle régule le sucre dans le sang."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Louis Pasteur !",
+   "bonus": "Premier patient sauvé en 1885."
   },
   {
-   "theme": "Musique",
-   "question": "Qui a composé Les Quatre Saisons ?",
+   "theme": "Espace",
+   "question": "Quelle est la plus grande planète du système solaire ?",
    "options": [
-    "Vivaldi",
-    "Bach",
-    "Mozart"
+    "Saturne",
+    "Neptune",
+    "Jupiter"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Vivaldi !",
-   "bonus": "Vivaldi était aussi prêtre."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Jupiter !",
+   "bonus": "Plus de 1 000 Terre pourraient y tenir."
   }
  ]
 }

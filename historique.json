@@ -116,13 +116,13 @@
   "Qui a écrit Les Misérables ?",
   "Quel est le symbole chimique du fer ?",
   "Quel organe produit l'insuline ?",
-  "Qui a composé Les Quatre Saisons ?"
+  "Qui a composé Les Quatre Saisons ?",
+  "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+  "Qui a mis au point le vaccin contre la rage ?",
+  "Quelle est la plus grande planète du système solaire ?"
  ],
- "videos": 39,
+ "videos": 40,
  "themes_recents": [
-  "Histoire",
-  "Cinéma",
-  "Musique",
   "Espace",
   "Sport",
   "Langue française",
@@ -131,6 +131,9 @@
   "Mythologie",
   "Art",
   "Géographie",
-  "Sciences"
+  "Sciences",
+  "Corps humain",
+  "Musique",
+  "Nourriture"
  ]
 }
