@@ -119,13 +119,13 @@
   "Qui a composé Les Quatre Saisons ?",
   "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
   "Qui a mis au point le vaccin contre la rage ?",
-  "Quelle est la plus grande planète du système solaire ?"
+  "Quelle est la plus grande planète du système solaire ?",
+  "Qui a inventé la montgolfière ?",
+  "Quelle est l'épice la plus chère du monde ?",
+  "Combien de quilles y a-t-il au bowling ?"
  ],
- "videos": 40,
+ "videos": 41,
  "themes_recents": [
-  "Espace",
-  "Sport",
-  "Langue française",
   "Inventions",
   "Animaux",
   "Mythologie",
@@ -134,6 +134,9 @@
   "Sciences",
   "Corps humain",
   "Musique",
-  "Nourriture"
+  "Nourriture",
+  "Histoire",
+  "Records",
+  "Langue française"
  ]
 }

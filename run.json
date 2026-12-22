@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-21T23:00:37",
+ "debut": "2026-12-22T21:26:56",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Corps humain, Musique, Nourriture",
-    "Évités (déjà faits récemment) : Inventions, Animaux, Mythologie, Art, Géographie, Sciences"
+    "Thèmes du jour : Histoire, Records, Langue française",
+    "Évités (déjà faits récemment) : Art, Géographie, Sciences, Corps humain, Musique, Nourriture"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (42 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (39 restantes)",
    "details": [
-    "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
-    "Qui a mis au point le vaccin contre la rage ?",
-    "Quelle est la plus grande planète du système solaire ?"
+    "Qui a inventé la montgolfière ?",
+    "Quelle est l'épice la plus chère du monde ?",
+    "Combien de quilles y a-t-il au bowling ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 33.8 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.1 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.45
+   "duree": 5.49
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.45,
+   "debut": 5.49,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_040.mp4",
+   "message": "Vidéo montée : quiz_041.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 25.14
+   "duree": 21.86
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 30.59,
+   "debut": 27.35,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 33.8 s",
-    "Poids 4.0 Mo"
+    "Durée 31.1 s",
+    "Poids 3.6 Mo"
    ],
    "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 30.65,
+   "debut": 27.41,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-21_quiz_040.mp4",
+    "Fichier : tiktoks/2026-12-22_quiz_041.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_040.mp4",
- "duree_totale": 30.6,
+ "video": "quiz_041.mp4",
+ "duree_totale": 27.4,
  "quiz": [
   {
-   "theme": "Sciences",
-   "question": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "theme": "Inventions",
+   "question": "Qui a inventé la montgolfière ?",
    "options": [
-    "Le CO2",
-    "L'oxygène",
-    "L'azote"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le CO2 !",
-   "bonus": "Et elles rejettent de l'oxygène."
-  },
-  {
-   "theme": "Sciences",
-   "question": "Qui a mis au point le vaccin contre la rage ?",
-   "options": [
-    "Marie Curie",
-    "Louis Pasteur",
-    "Robert Koch"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Louis Pasteur !",
-   "bonus": "Premier patient sauvé en 1885."
-  },
-  {
-   "theme": "Espace",
-   "question": "Quelle est la plus grande planète du système solaire ?",
-   "options": [
-    "Saturne",
-    "Neptune",
-    "Jupiter"
+    "Les frères Wright",
+    "Les frères Lumière",
+    "Les Montgolfier"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Jupiter !",
-   "bonus": "Plus de 1 000 Terre pourraient y tenir."
+   "reponse_voix": "Réponse C : Les Montgolfier !",
+   "bonus": "Premier vol habité en 1783."
+  },
+  {
+   "theme": "Nourriture",
+   "question": "Quelle est l'épice la plus chère du monde ?",
+   "options": [
+    "Le safran",
+    "La vanille",
+    "La cannelle"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Le safran !",
+   "bonus": "Ce sont les stigmates d'une fleur de crocus."
+  },
+  {
+   "theme": "Sport",
+   "question": "Combien de quilles y a-t-il au bowling ?",
+   "options": [
+    "Dix",
+    "Neuf",
+    "Douze"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Dix !",
+   "bonus": "Un strike : toutes les quilles d'un coup."
   }
  ]
 }
