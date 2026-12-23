@@ -122,13 +122,13 @@
   "Quelle est la plus grande planète du système solaire ?",
   "Qui a inventé la montgolfière ?",
   "Quelle est l'épice la plus chère du monde ?",
-  "Combien de quilles y a-t-il au bowling ?"
+  "Combien de quilles y a-t-il au bowling ?",
+  "Quel roi était surnommé le Roi-Soleil ?",
+  "Qui est le dieu de la mer chez les Romains ?",
+  "Quelle est la capitale du Japon ?"
  ],
- "videos": 41,
+ "videos": 42,
  "themes_recents": [
-  "Inventions",
-  "Animaux",
-  "Mythologie",
   "Art",
   "Géographie",
   "Sciences",
@@ -137,6 +137,9 @@
   "Nourriture",
   "Histoire",
   "Records",
-  "Langue française"
+  "Langue française",
+  "Art",
+  "Cinéma",
+  "Sport"
  ]
 }
