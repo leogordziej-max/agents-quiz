@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-23T21:20:00",
+ "debut": "2026-12-24T21:17:42",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Art, Cinéma, Sport",
-    "Évités (déjà faits récemment) : Corps humain, Musique, Nourriture, Histoire, Records, Langue française"
+    "Thèmes du jour : Nourriture, Mythologie, Musique",
+    "Évités (déjà faits récemment) : Histoire, Records, Langue française, Art, Cinéma, Sport"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (36 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (33 restantes)",
    "details": [
-    "Quel roi était surnommé le Roi-Soleil ?",
-    "Qui est le dieu de la mer chez les Romains ?",
-    "Quelle est la capitale du Japon ?"
+    "Qui a formulé la théorie de la relativité ?",
+    "Combien de planètes compte le système solaire ?",
+    "Quel navire a coulé en 1912 après un iceberg ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.2 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.7 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Prouve que t'as une bonne culture générale. Go !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 3.86
+   "duree": 5.61
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 3.86,
+   "debut": 5.61,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_042.mp4",
+   "message": "Vidéo montée : quiz_043.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 16.32
+   "duree": 22.59
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 20.18,
+   "debut": 28.2,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.2 s",
-    "Poids 3.7 Mo"
+    "Durée 33.7 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 20.22,
+   "debut": 28.25,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-23_quiz_042.mp4",
+    "Fichier : tiktoks/2026-12-24_quiz_043.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_042.mp4",
- "duree_totale": 20.2,
+ "video": "quiz_043.mp4",
+ "duree_totale": 28.3,
  "quiz": [
   {
+   "theme": "Sciences",
+   "question": "Qui a formulé la théorie de la relativité ?",
+   "options": [
+    "Einstein",
+    "Newton",
+    "Pasteur"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Einstein !",
+   "bonus": "Son prix Nobel récompense un autre travail."
+  },
+  {
+   "theme": "Espace",
+   "question": "Combien de planètes compte le système solaire ?",
+   "options": [
+    "Huit",
+    "Neuf",
+    "Sept"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Huit !",
+   "bonus": "Pluton a été déclassée en 2006."
+  },
+  {
    "theme": "Histoire",
-   "question": "Quel roi était surnommé le Roi-Soleil ?",
+   "question": "Quel navire a coulé en 1912 après un iceberg ?",
    "options": [
-    "Louis XIV",
-    "Louis XVI",
-    "Henri IV"
+    "Le Lusitania",
+    "Le Britannic",
+    "Le Titanic"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Louis XIV !",
-   "bonus": "Il a régné 72 ans."
-  },
-  {
-   "theme": "Mythologie",
-   "question": "Qui est le dieu de la mer chez les Romains ?",
-   "options": [
-    "Neptune",
-    "Mars",
-    "Jupiter"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Neptune !",
-   "bonus": "Son équivalent grec est Poséidon."
-  },
-  {
-   "theme": "Géographie",
-   "question": "Quelle est la capitale du Japon ?",
-   "options": [
-    "Kyoto",
-    "Tokyo",
-    "Osaka"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Tokyo !",
-   "bonus": "Kyoto a été capitale pendant plus de 1 000 ans."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Le Titanic !",
+   "bonus": "C'était son tout premier voyage."
   }
  ]
 }

@@ -125,13 +125,13 @@
   "Combien de quilles y a-t-il au bowling ?",
   "Quel roi était surnommé le Roi-Soleil ?",
   "Qui est le dieu de la mer chez les Romains ?",
-  "Quelle est la capitale du Japon ?"
+  "Quelle est la capitale du Japon ?",
+  "Qui a formulé la théorie de la relativité ?",
+  "Combien de planètes compte le système solaire ?",
+  "Quel navire a coulé en 1912 après un iceberg ?"
  ],
- "videos": 42,
+ "videos": 43,
  "themes_recents": [
-  "Art",
-  "Géographie",
-  "Sciences",
   "Corps humain",
   "Musique",
   "Nourriture",
@@ -140,6 +140,9 @@
   "Langue française",
   "Art",
   "Cinéma",
-  "Sport"
+  "Sport",
+  "Nourriture",
+  "Mythologie",
+  "Musique"
  ]
 }
