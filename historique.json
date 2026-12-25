@@ -128,13 +128,13 @@
   "Quelle est la capitale du Japon ?",
   "Qui a formulé la théorie de la relativité ?",
   "Combien de planètes compte le système solaire ?",
-  "Quel navire a coulé en 1912 après un iceberg ?"
+  "Quel navire a coulé en 1912 après un iceberg ?",
+  "Quel est le plus grand animal du monde ?",
+  "Sur quel continent se trouve l'Égypte ?",
+  "Qui a écrit Roméo et Juliette ?"
  ],
- "videos": 43,
+ "videos": 44,
  "themes_recents": [
-  "Corps humain",
-  "Musique",
-  "Nourriture",
   "Histoire",
   "Records",
   "Langue française",
@@ -143,6 +143,9 @@
   "Sport",
   "Nourriture",
   "Mythologie",
-  "Musique"
+  "Musique",
+  "Inventions",
+  "Langue française",
+  "Animaux"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-24T21:17:42",
+ "debut": "2026-12-25T21:18:55",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Nourriture, Mythologie, Musique",
-    "Évités (déjà faits récemment) : Histoire, Records, Langue française, Art, Cinéma, Sport"
+    "Thèmes du jour : Inventions, Langue française, Animaux",
+    "Évités (déjà faits récemment) : Art, Cinéma, Sport, Nourriture, Mythologie, Musique"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (33 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (30 restantes)",
    "details": [
-    "Qui a formulé la théorie de la relativité ?",
-    "Combien de planètes compte le système solaire ?",
-    "Quel navire a coulé en 1912 après un iceberg ?"
+    "Quel est le plus grand animal du monde ?",
+    "Sur quel continent se trouve l'Égypte ?",
+    "Qui a écrit Roméo et Juliette ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 33.7 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.5 s",
    "details": [
-    "Accroche : Prouve que t'as une bonne culture générale. Go !",
+    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.61
+   "duree": 5.62
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.61,
+   "debut": 5.62,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_043.mp4",
+   "message": "Vidéo montée : quiz_044.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 22.59
+   "duree": 23.41
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 28.2,
+   "debut": 29.04,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 33.7 s",
-    "Poids 3.8 Mo"
+    "Durée 32.5 s",
+    "Poids 3.7 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.06
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 28.25,
+   "debut": 29.09,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-24_quiz_043.mp4",
+    "Fichier : tiktoks/2026-12-25_quiz_044.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_043.mp4",
- "duree_totale": 28.3,
+ "video": "quiz_044.mp4",
+ "duree_totale": 29.1,
  "quiz": [
   {
-   "theme": "Sciences",
-   "question": "Qui a formulé la théorie de la relativité ?",
+   "theme": "Animaux",
+   "question": "Quel est le plus grand animal du monde ?",
    "options": [
-    "Einstein",
-    "Newton",
-    "Pasteur"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Einstein !",
-   "bonus": "Son prix Nobel récompense un autre travail."
-  },
-  {
-   "theme": "Espace",
-   "question": "Combien de planètes compte le système solaire ?",
-   "options": [
-    "Huit",
-    "Neuf",
-    "Sept"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Huit !",
-   "bonus": "Pluton a été déclassée en 2006."
-  },
-  {
-   "theme": "Histoire",
-   "question": "Quel navire a coulé en 1912 après un iceberg ?",
-   "options": [
-    "Le Lusitania",
-    "Le Britannic",
-    "Le Titanic"
+    "L'éléphant",
+    "Le requin-baleine",
+    "La baleine bleue"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : Le Titanic !",
-   "bonus": "C'était son tout premier voyage."
+   "reponse_voix": "Réponse C : La baleine bleue !",
+   "bonus": "Elle peut dépasser 25 mètres."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Sur quel continent se trouve l'Égypte ?",
+   "options": [
+    "L'Asie",
+    "L'Europe",
+    "L'Afrique"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : L'Afrique !",
+   "bonus": "Seul le Sinaï se trouve en Asie."
+  },
+  {
+   "theme": "Littérature",
+   "question": "Qui a écrit Roméo et Juliette ?",
+   "options": [
+    "Shakespeare",
+    "Molière",
+    "Victor Hugo"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Shakespeare !",
+   "bonus": "L'histoire se passe à Vérone."
   }
  ]
 }
