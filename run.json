@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-25T21:18:55",
+ "debut": "2026-12-26T20:07:31",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Inventions, Langue française, Animaux",
-    "Évités (déjà faits récemment) : Art, Cinéma, Sport, Nourriture, Mythologie, Musique"
+    "Thèmes du jour : Records, Géographie, Histoire",
+    "Évités (déjà faits récemment) : Nourriture, Mythologie, Musique, Inventions, Langue française, Animaux"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (30 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (27 restantes)",
    "details": [
-    "Quel est le plus grand animal du monde ?",
-    "Sur quel continent se trouve l'Égypte ?",
-    "Qui a écrit Roméo et Juliette ?"
+    "Quel pharaon a un tombeau découvert en 1922 ?",
+    "Quel est le satellite naturel de la Terre ?",
+    "Qu'a inventé Blaise Pascal à 19 ans ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.5 s",
+   "message": "Voix, musique et bruitages prêts, durée 33.1 s",
    "details": [
-    "Accroche : Trois questions, trois secondes chacune. T'es cap ?",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.62
+   "duree": 4.91
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.62,
+   "debut": 4.91,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_044.mp4",
+   "message": "Vidéo montée : quiz_045.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 23.41
+   "duree": 23.0
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 29.04,
+   "debut": 27.91,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.5 s",
-    "Poids 3.7 Mo"
+    "Durée 33.1 s",
+    "Poids 3.8 Mo"
    ],
-   "duree": 0.06
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 29.09,
+   "debut": 27.96,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-25_quiz_044.mp4",
+    "Fichier : tiktoks/2026-12-26_quiz_045.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_044.mp4",
- "duree_totale": 29.1,
+ "video": "quiz_045.mp4",
+ "duree_totale": 28.0,
  "quiz": [
   {
-   "theme": "Animaux",
-   "question": "Quel est le plus grand animal du monde ?",
+   "theme": "Histoire",
+   "question": "Quel pharaon a un tombeau découvert en 1922 ?",
    "options": [
-    "L'éléphant",
-    "Le requin-baleine",
-    "La baleine bleue"
+    "Ramsès II",
+    "Toutânkhamon",
+    "Khéops"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : La baleine bleue !",
-   "bonus": "Elle peut dépasser 25 mètres."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Toutânkhamon !",
+   "bonus": "Découvert par l'archéologue Howard Carter."
   },
   {
-   "theme": "Géographie",
-   "question": "Sur quel continent se trouve l'Égypte ?",
+   "theme": "Espace",
+   "question": "Quel est le satellite naturel de la Terre ?",
    "options": [
-    "L'Asie",
-    "L'Europe",
-    "L'Afrique"
+    "Phobos",
+    "La Lune",
+    "Titan"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : L'Afrique !",
-   "bonus": "Seul le Sinaï se trouve en Asie."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : La Lune !",
+   "bonus": "Elle s'éloigne de nous de 3,8 cm par an."
   },
   {
-   "theme": "Littérature",
-   "question": "Qui a écrit Roméo et Juliette ?",
+   "theme": "Inventions",
+   "question": "Qu'a inventé Blaise Pascal à 19 ans ?",
    "options": [
-    "Shakespeare",
-    "Molière",
-    "Victor Hugo"
+    "Le baromètre",
+    "La boussole",
+    "Une machine à calculer"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Shakespeare !",
-   "bonus": "L'histoire se passe à Vérone."
+   "bonne": 2,
+   "reponse_voix": "Réponse C : Une machine à calculer !",
+   "bonus": "On l'appelle la Pascaline."
   }
  ]
 }

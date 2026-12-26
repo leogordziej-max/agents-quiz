@@ -131,13 +131,13 @@
   "Quel navire a coulé en 1912 après un iceberg ?",
   "Quel est le plus grand animal du monde ?",
   "Sur quel continent se trouve l'Égypte ?",
-  "Qui a écrit Roméo et Juliette ?"
+  "Qui a écrit Roméo et Juliette ?",
+  "Quel pharaon a un tombeau découvert en 1922 ?",
+  "Quel est le satellite naturel de la Terre ?",
+  "Qu'a inventé Blaise Pascal à 19 ans ?"
  ],
- "videos": 44,
+ "videos": 45,
  "themes_recents": [
-  "Histoire",
-  "Records",
-  "Langue française",
   "Art",
   "Cinéma",
   "Sport",
@@ -146,6 +146,9 @@
   "Musique",
   "Inventions",
   "Langue française",
-  "Animaux"
+  "Animaux",
+  "Records",
+  "Géographie",
+  "Histoire"
  ]
 }
