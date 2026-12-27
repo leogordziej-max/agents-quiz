@@ -134,13 +134,13 @@
   "Qui a écrit Roméo et Juliette ?",
   "Quel pharaon a un tombeau découvert en 1922 ?",
   "Quel est le satellite naturel de la Terre ?",
-  "Qu'a inventé Blaise Pascal à 19 ans ?"
+  "Qu'a inventé Blaise Pascal à 19 ans ?",
+  "Quelle est la valeur arrondie de pi ?",
+  "Combien de lettres compte l'alphabet français ?",
+  "Quelle est la vitesse de la lumière environ ?"
  ],
- "videos": 45,
+ "videos": 46,
  "themes_recents": [
-  "Art",
-  "Cinéma",
-  "Sport",
   "Nourriture",
   "Mythologie",
   "Musique",
@@ -149,6 +149,9 @@
   "Animaux",
   "Records",
   "Géographie",
-  "Histoire"
+  "Histoire",
+  "Sciences",
+  "Art",
+  "Cinéma"
  ]
 }

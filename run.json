@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-26T20:07:31",
+ "debut": "2026-12-27T20:39:27",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Records, Géographie, Histoire",
-    "Évités (déjà faits récemment) : Nourriture, Mythologie, Musique, Inventions, Langue française, Animaux"
+    "Thèmes du jour : Sciences, Art, Cinéma",
+    "Évités (déjà faits récemment) : Inventions, Langue française, Animaux, Records, Géographie, Histoire"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (27 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (24 restantes)",
    "details": [
-    "Quel pharaon a un tombeau découvert en 1922 ?",
-    "Quel est le satellite naturel de la Terre ?",
-    "Qu'a inventé Blaise Pascal à 19 ans ?"
+    "Quelle est la valeur arrondie de pi ?",
+    "Combien de lettres compte l'alphabet français ?",
+    "Quelle est la vitesse de la lumière environ ?"
    ],
    "duree": 0.0
   },
@@ -42,27 +42,27 @@
    "statut": "ok",
    "message": "Voix, musique et bruitages prêts, durée 33.1 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Prouve que t'as une bonne culture générale. Go !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.91
+   "duree": 4.63
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.91,
+   "debut": 4.63,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_045.mp4",
+   "message": "Vidéo montée : quiz_046.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 23.0
+   "duree": 20.07
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 27.91,
+   "debut": 24.7,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
@@ -76,11 +76,11 @@
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 27.96,
+   "debut": 24.74,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-26_quiz_045.mp4",
+    "Fichier : tiktoks/2026-12-27_quiz_046.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_045.mp4",
- "duree_totale": 28.0,
+ "video": "quiz_046.mp4",
+ "duree_totale": 24.7,
  "quiz": [
   {
-   "theme": "Histoire",
-   "question": "Quel pharaon a un tombeau découvert en 1922 ?",
+   "theme": "Sciences",
+   "question": "Quelle est la valeur arrondie de pi ?",
    "options": [
-    "Ramsès II",
-    "Toutânkhamon",
-    "Khéops"
+    "3,14",
+    "2,72",
+    "1,62"
    ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Toutânkhamon !",
-   "bonus": "Découvert par l'archéologue Howard Carter."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : 3,14 !",
+   "bonus": "Les deux autres : e et le nombre d'or."
   },
   {
-   "theme": "Espace",
-   "question": "Quel est le satellite naturel de la Terre ?",
+   "theme": "Langue française",
+   "question": "Combien de lettres compte l'alphabet français ?",
    "options": [
-    "Phobos",
-    "La Lune",
-    "Titan"
+    "24",
+    "26",
+    "28"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : La Lune !",
-   "bonus": "Elle s'éloigne de nous de 3,8 cm par an."
+   "reponse_voix": "Réponse B : 26 !",
+   "bonus": "Dont 6 voyelles : a, e, i, o, u, y."
   },
   {
-   "theme": "Inventions",
-   "question": "Qu'a inventé Blaise Pascal à 19 ans ?",
+   "theme": "Sciences",
+   "question": "Quelle est la vitesse de la lumière environ ?",
    "options": [
-    "Le baromètre",
-    "La boussole",
-    "Une machine à calculer"
+    "30 000 km/s",
+    "300 000 km/s",
+    "3 000 km/s"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Une machine à calculer !",
-   "bonus": "On l'appelle la Pascaline."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : 300 000 km/s !",
+   "bonus": "La lumière du Soleil met environ 8 minutes."
   }
  ]
 }
