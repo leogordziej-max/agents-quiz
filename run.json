@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-29T00:37:55",
+ "debut": "2026-12-29T22:12:45",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Espace, Mythologie, Inventions",
-    "Évités (déjà faits récemment) : Records, Géographie, Histoire, Sciences, Art, Cinéma"
+    "Thèmes du jour : Nourriture, Musique, Géographie",
+    "Évités (déjà faits récemment) : Sciences, Art, Cinéma, Espace, Mythologie, Inventions"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (21 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (18 restantes)",
    "details": [
-    "Quel est le contraire de « généreux » ?",
-    "Quel pays a la forme d'une botte ?",
-    "Qui a sculpté Le Penseur ?"
+    "Combien de jours compte une année bissextile ?",
+    "Qui a écrit Les Trois Mousquetaires ?",
+    "Quelle est la capitale du Brésil ?"
    ],
    "duree": 0.0
   },
@@ -40,7 +40,7 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 30.3 s",
+   "message": "Voix, musique et bruitages prêts, durée 32.3 s",
    "details": [
     "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
@@ -53,34 +53,34 @@
    "role": "Montage",
    "debut": 2.91,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_047.mp4",
+   "message": "Vidéo montée : quiz_048.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 12.95
+   "duree": 13.62
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 15.86,
+   "debut": 16.53,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 30.3 s",
-    "Poids 3.6 Mo"
+    "Durée 32.3 s",
+    "Poids 3.7 Mo"
    ],
    "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 15.9,
+   "debut": 16.57,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-29_quiz_047.mp4",
+    "Fichier : tiktoks/2026-12-29_quiz_048.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_047.mp4",
- "duree_totale": 15.9,
+ "video": "quiz_048.mp4",
+ "duree_totale": 16.6,
  "quiz": [
   {
-   "theme": "Langue française",
-   "question": "Quel est le contraire de « généreux » ?",
+   "theme": "Records",
+   "question": "Combien de jours compte une année bissextile ?",
    "options": [
-    "Gentil",
-    "Avare",
-    "Riche"
+    "365",
+    "367",
+    "366"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : 366 !",
+   "bonus": "Février a alors 29 jours."
+  },
+  {
+   "theme": "Littérature",
+   "question": "Qui a écrit Les Trois Mousquetaires ?",
+   "options": [
+    "Molière",
+    "Alexandre Dumas",
+    "Émile Zola"
    ],
    "bonne": 1,
-   "reponse_voix": "Réponse B : Avare !",
-   "bonus": "Harpagon, chez Molière, est l'avare type."
+   "reponse_voix": "Réponse B : Alexandre Dumas !",
+   "bonus": "D'Artagnan rejoint les trois mousquetaires."
   },
   {
    "theme": "Géographie",
-   "question": "Quel pays a la forme d'une botte ?",
+   "question": "Quelle est la capitale du Brésil ?",
    "options": [
-    "La Grèce",
-    "Le Portugal",
-    "L'Italie"
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília"
    ],
    "bonne": 2,
-   "reponse_voix": "Réponse C : L'Italie !",
-   "bonus": "La Sicile est sa plus grande île."
-  },
-  {
-   "theme": "Art",
-   "question": "Qui a sculpté Le Penseur ?",
-   "options": [
-    "Rodin",
-    "Michel-Ange",
-    "Camille Claudel"
-   ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Rodin !",
-   "bonus": "Un exemplaire est au musée Rodin, à Paris."
+   "reponse_voix": "Réponse C : Brasília !",
+   "bonus": "Construite de toutes pièces, inaugurée en 1960."
   }
  ]
 }

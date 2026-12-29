@@ -140,13 +140,13 @@
   "Quelle est la vitesse de la lumière environ ?",
   "Quel est le contraire de « généreux » ?",
   "Quel pays a la forme d'une botte ?",
-  "Qui a sculpté Le Penseur ?"
+  "Qui a sculpté Le Penseur ?",
+  "Combien de jours compte une année bissextile ?",
+  "Qui a écrit Les Trois Mousquetaires ?",
+  "Quelle est la capitale du Brésil ?"
  ],
- "videos": 47,
+ "videos": 48,
  "themes_recents": [
-  "Inventions",
-  "Langue française",
-  "Animaux",
   "Records",
   "Géographie",
   "Histoire",
@@ -155,6 +155,9 @@
   "Cinéma",
   "Espace",
   "Mythologie",
-  "Inventions"
+  "Inventions",
+  "Nourriture",
+  "Musique",
+  "Géographie"
  ]
 }
