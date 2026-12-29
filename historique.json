@@ -137,13 +137,13 @@
   "Qu'a inventé Blaise Pascal à 19 ans ?",
   "Quelle est la valeur arrondie de pi ?",
   "Combien de lettres compte l'alphabet français ?",
-  "Quelle est la vitesse de la lumière environ ?"
+  "Quelle est la vitesse de la lumière environ ?",
+  "Quel est le contraire de « généreux » ?",
+  "Quel pays a la forme d'une botte ?",
+  "Qui a sculpté Le Penseur ?"
  ],
- "videos": 46,
+ "videos": 47,
  "themes_recents": [
-  "Nourriture",
-  "Mythologie",
-  "Musique",
   "Inventions",
   "Langue française",
   "Animaux",
@@ -152,6 +152,9 @@
   "Histoire",
   "Sciences",
   "Art",
-  "Cinéma"
+  "Cinéma",
+  "Espace",
+  "Mythologie",
+  "Inventions"
  ]
 }

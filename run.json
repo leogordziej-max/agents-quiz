@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-27T20:39:27",
+ "debut": "2026-12-29T00:37:55",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Sciences, Art, Cinéma",
-    "Évités (déjà faits récemment) : Inventions, Langue française, Animaux, Records, Géographie, Histoire"
+    "Thèmes du jour : Espace, Mythologie, Inventions",
+    "Évités (déjà faits récemment) : Records, Géographie, Histoire, Sciences, Art, Cinéma"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (24 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (21 restantes)",
    "details": [
-    "Quelle est la valeur arrondie de pi ?",
-    "Combien de lettres compte l'alphabet français ?",
-    "Quelle est la vitesse de la lumière environ ?"
+    "Quel est le contraire de « généreux » ?",
+    "Quel pays a la forme d'une botte ?",
+    "Qui a sculpté Le Penseur ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 33.1 s",
+   "message": "Voix, musique et bruitages prêts, durée 30.3 s",
    "details": [
-    "Accroche : Prouve que t'as une bonne culture générale. Go !",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 4.63
+   "duree": 2.91
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 4.63,
+   "debut": 2.91,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_046.mp4",
+   "message": "Vidéo montée : quiz_047.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 20.07
+   "duree": 12.95
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 24.7,
+   "debut": 15.86,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 33.1 s",
-    "Poids 3.8 Mo"
+    "Durée 30.3 s",
+    "Poids 3.6 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 24.74,
+   "debut": 15.9,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-27_quiz_046.mp4",
+    "Fichier : tiktoks/2026-12-29_quiz_047.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_046.mp4",
- "duree_totale": 24.7,
+ "video": "quiz_047.mp4",
+ "duree_totale": 15.9,
  "quiz": [
   {
-   "theme": "Sciences",
-   "question": "Quelle est la valeur arrondie de pi ?",
+   "theme": "Langue française",
+   "question": "Quel est le contraire de « généreux » ?",
    "options": [
-    "3,14",
-    "2,72",
-    "1,62"
+    "Gentil",
+    "Avare",
+    "Riche"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Avare !",
+   "bonus": "Harpagon, chez Molière, est l'avare type."
+  },
+  {
+   "theme": "Géographie",
+   "question": "Quel pays a la forme d'une botte ?",
+   "options": [
+    "La Grèce",
+    "Le Portugal",
+    "L'Italie"
+   ],
+   "bonne": 2,
+   "reponse_voix": "Réponse C : L'Italie !",
+   "bonus": "La Sicile est sa plus grande île."
+  },
+  {
+   "theme": "Art",
+   "question": "Qui a sculpté Le Penseur ?",
+   "options": [
+    "Rodin",
+    "Michel-Ange",
+    "Camille Claudel"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : 3,14 !",
-   "bonus": "Les deux autres : e et le nombre d'or."
-  },
-  {
-   "theme": "Langue française",
-   "question": "Combien de lettres compte l'alphabet français ?",
-   "options": [
-    "24",
-    "26",
-    "28"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : 26 !",
-   "bonus": "Dont 6 voyelles : a, e, i, o, u, y."
-  },
-  {
-   "theme": "Sciences",
-   "question": "Quelle est la vitesse de la lumière environ ?",
-   "options": [
-    "30 000 km/s",
-    "300 000 km/s",
-    "3 000 km/s"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : 300 000 km/s !",
-   "bonus": "La lumière du Soleil met environ 8 minutes."
+   "reponse_voix": "Réponse A : Rodin !",
+   "bonus": "Un exemplaire est au musée Rodin, à Paris."
   }
  ]
 }
