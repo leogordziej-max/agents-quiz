@@ -143,13 +143,13 @@
   "Qui a sculpté Le Penseur ?",
   "Combien de jours compte une année bissextile ?",
   "Qui a écrit Les Trois Mousquetaires ?",
-  "Quelle est la capitale du Brésil ?"
+  "Quelle est la capitale du Brésil ?",
+  "Qui a composé La Flûte enchantée ?",
+  "Quelle est l'étoile la plus proche de la Terre ?",
+  "Quelle planète est surnommée la planète rouge ?"
  ],
- "videos": 48,
+ "videos": 49,
  "themes_recents": [
-  "Records",
-  "Géographie",
-  "Histoire",
   "Sciences",
   "Art",
   "Cinéma",
@@ -158,6 +158,9 @@
   "Inventions",
   "Nourriture",
   "Musique",
-  "Géographie"
+  "Géographie",
+  "Sport",
+  "Animaux",
+  "Histoire"
  ]
 }

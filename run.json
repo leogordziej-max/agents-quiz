@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-29T22:12:45",
+ "debut": "2026-12-30T23:52:07",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Nourriture, Musique, Géographie",
-    "Évités (déjà faits récemment) : Sciences, Art, Cinéma, Espace, Mythologie, Inventions"
+    "Thèmes du jour : Sport, Animaux, Histoire",
+    "Évités (déjà faits récemment) : Espace, Mythologie, Inventions, Nourriture, Musique, Géographie"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (18 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (15 restantes)",
    "details": [
-    "Combien de jours compte une année bissextile ?",
-    "Qui a écrit Les Trois Mousquetaires ?",
-    "Quelle est la capitale du Brésil ?"
+    "Qui a composé La Flûte enchantée ?",
+    "Quelle est l'étoile la plus proche de la Terre ?",
+    "Quelle planète est surnommée la planète rouge ?"
    ],
    "duree": 0.0
   },
@@ -40,47 +40,47 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 32.3 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.6 s",
    "details": [
-    "Accroche : Arrête de scroller, et réponds vite !",
+    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 2.91
+   "duree": 5.44
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 2.91,
+   "debut": 5.45,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_048.mp4",
+   "message": "Vidéo montée : quiz_049.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 13.62
+   "duree": 21.81
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 16.53,
+   "debut": 27.26,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 32.3 s",
+    "Durée 31.6 s",
     "Poids 3.7 Mo"
    ],
-   "duree": 0.04
+   "duree": 0.05
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 16.57,
+   "debut": 27.31,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-29_quiz_048.mp4",
+    "Fichier : tiktoks/2026-12-30_quiz_049.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
@@ -88,44 +88,44 @@
   }
  ],
  "source": "banque",
- "video": "quiz_048.mp4",
- "duree_totale": 16.6,
+ "video": "quiz_049.mp4",
+ "duree_totale": 27.3,
  "quiz": [
   {
-   "theme": "Records",
-   "question": "Combien de jours compte une année bissextile ?",
+   "theme": "Musique",
+   "question": "Qui a composé La Flûte enchantée ?",
    "options": [
-    "365",
-    "367",
-    "366"
+    "Mozart",
+    "Bach",
+    "Vivaldi"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : 366 !",
-   "bonus": "Février a alors 29 jours."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Mozart !",
+   "bonus": "Un de ses derniers opéras, en 1791."
   },
   {
-   "theme": "Littérature",
-   "question": "Qui a écrit Les Trois Mousquetaires ?",
+   "theme": "Espace",
+   "question": "Quelle est l'étoile la plus proche de la Terre ?",
    "options": [
-    "Molière",
-    "Alexandre Dumas",
-    "Émile Zola"
+    "Le Soleil",
+    "Proxima du Centaure",
+    "Sirius"
    ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Alexandre Dumas !",
-   "bonus": "D'Artagnan rejoint les trois mousquetaires."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Le Soleil !",
+   "bonus": "Juste après lui : Proxima du Centaure."
   },
   {
-   "theme": "Géographie",
-   "question": "Quelle est la capitale du Brésil ?",
+   "theme": "Espace",
+   "question": "Quelle planète est surnommée la planète rouge ?",
    "options": [
-    "Rio de Janeiro",
-    "São Paulo",
-    "Brasília"
+    "Mars",
+    "Vénus",
+    "Jupiter"
    ],
-   "bonne": 2,
-   "reponse_voix": "Réponse C : Brasília !",
-   "bonus": "Construite de toutes pièces, inaugurée en 1960."
+   "bonne": 0,
+   "reponse_voix": "Réponse A : Mars !",
+   "bonus": "Sa couleur vient de l'oxyde de fer."
   }
  ]
 }
