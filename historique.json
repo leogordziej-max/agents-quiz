@@ -146,13 +146,13 @@
   "Quelle est la capitale du Brésil ?",
   "Qui a composé La Flûte enchantée ?",
   "Quelle est l'étoile la plus proche de la Terre ?",
-  "Quelle planète est surnommée la planète rouge ?"
+  "Quelle planète est surnommée la planète rouge ?",
+  "Quel organe pompe le sang ?",
+  "Quelle récompense remet le Festival de Cannes ?",
+  "Combien d'anneaux sur le drapeau olympique ?"
  ],
- "videos": 49,
+ "videos": 50,
  "themes_recents": [
-  "Sciences",
-  "Art",
-  "Cinéma",
   "Espace",
   "Mythologie",
   "Inventions",
@@ -161,6 +161,9 @@
   "Géographie",
   "Sport",
   "Animaux",
-  "Histoire"
+  "Histoire",
+  "Records",
+  "Sciences",
+  "Cinéma"
  ]
 }

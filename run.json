@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-30T23:52:07",
+ "debut": "2026-12-31T21:52:18",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Sport, Animaux, Histoire",
-    "Évités (déjà faits récemment) : Espace, Mythologie, Inventions, Nourriture, Musique, Géographie"
+    "Thèmes du jour : Records, Sciences, Cinéma",
+    "Évités (déjà faits récemment) : Nourriture, Musique, Géographie, Sport, Animaux, Histoire"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (15 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (12 restantes)",
    "details": [
-    "Qui a composé La Flûte enchantée ?",
-    "Quelle est l'étoile la plus proche de la Terre ?",
-    "Quelle planète est surnommée la planète rouge ?"
+    "Quel organe pompe le sang ?",
+    "Quelle récompense remet le Festival de Cannes ?",
+    "Combien d'anneaux sur le drapeau olympique ?"
    ],
    "duree": 0.0
   },
@@ -40,35 +40,35 @@
    "role": "Voix off",
    "debut": 0.0,
    "statut": "ok",
-   "message": "Voix, musique et bruitages prêts, durée 31.6 s",
+   "message": "Voix, musique et bruitages prêts, durée 31.9 s",
    "details": [
     "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.44
+   "duree": 5.05
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.45,
+   "debut": 5.05,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_049.mp4",
+   "message": "Vidéo montée : quiz_050.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 21.81
+   "duree": 21.33
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 27.26,
+   "debut": 26.38,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.6 s",
+    "Durée 31.8 s",
     "Poids 3.7 Mo"
    ],
    "duree": 0.05
@@ -76,56 +76,56 @@
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 27.31,
+   "debut": 26.43,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-30_quiz_049.mp4",
+    "Fichier : tiktoks/2026-12-31_quiz_050.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
-   "duree": 0.0
+   "duree": 0.02
   }
  ],
  "source": "banque",
- "video": "quiz_049.mp4",
- "duree_totale": 27.3,
+ "video": "quiz_050.mp4",
+ "duree_totale": 26.5,
  "quiz": [
   {
-   "theme": "Musique",
-   "question": "Qui a composé La Flûte enchantée ?",
+   "theme": "Corps humain",
+   "question": "Quel organe pompe le sang ?",
    "options": [
-    "Mozart",
-    "Bach",
-    "Vivaldi"
+    "Les poumons",
+    "Le cœur",
+    "Le foie"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Mozart !",
-   "bonus": "Un de ses derniers opéras, en 1791."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : Le cœur !",
+   "bonus": "Il bat environ 100 000 fois par jour."
   },
   {
-   "theme": "Espace",
-   "question": "Quelle est l'étoile la plus proche de la Terre ?",
+   "theme": "Cinéma",
+   "question": "Quelle récompense remet le Festival de Cannes ?",
    "options": [
-    "Le Soleil",
-    "Proxima du Centaure",
-    "Sirius"
+    "L'Oscar",
+    "La Palme d'or",
+    "Le César"
    ],
-   "bonne": 0,
-   "reponse_voix": "Réponse A : Le Soleil !",
-   "bonus": "Juste après lui : Proxima du Centaure."
+   "bonne": 1,
+   "reponse_voix": "Réponse B : La Palme d'or !",
+   "bonus": "Le festival existe depuis 1946."
   },
   {
-   "theme": "Espace",
-   "question": "Quelle planète est surnommée la planète rouge ?",
+   "theme": "Sport",
+   "question": "Combien d'anneaux sur le drapeau olympique ?",
    "options": [
-    "Mars",
-    "Vénus",
-    "Jupiter"
+    "Cinq",
+    "Quatre",
+    "Six"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Mars !",
-   "bonus": "Sa couleur vient de l'oxyde de fer."
+   "reponse_voix": "Réponse A : Cinq !",
+   "bonus": "Ils symbolisent l'union des continents."
   }
  ]
 }
