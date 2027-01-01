@@ -149,13 +149,13 @@
   "Quelle planète est surnommée la planète rouge ?",
   "Quel organe pompe le sang ?",
   "Quelle récompense remet le Festival de Cannes ?",
-  "Combien d'anneaux sur le drapeau olympique ?"
+  "Combien d'anneaux sur le drapeau olympique ?",
+  "Quel fleuve traverse Paris ?",
+  "Combien de secondes y a-t-il dans une heure ?",
+  "Combien de minutes compte une journée ?"
  ],
- "videos": 50,
+ "videos": 51,
  "themes_recents": [
-  "Espace",
-  "Mythologie",
-  "Inventions",
   "Nourriture",
   "Musique",
   "Géographie",
@@ -164,6 +164,9 @@
   "Histoire",
   "Records",
   "Sciences",
-  "Cinéma"
+  "Cinéma",
+  "Art",
+  "Mythologie",
+  "Corps humain"
  ]
 }

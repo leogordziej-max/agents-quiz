@@ -1,5 +1,5 @@
 {
- "debut": "2026-12-31T21:52:18",
+ "debut": "2027-01-01T22:15:04",
  "agents": [
   {
    "nom": "Léa",
@@ -8,8 +8,8 @@
    "statut": "ok",
    "message": "3 thèmes choisis",
    "details": [
-    "Thèmes du jour : Records, Sciences, Cinéma",
-    "Évités (déjà faits récemment) : Nourriture, Musique, Géographie, Sport, Animaux, Histoire"
+    "Thèmes du jour : Art, Mythologie, Corps humain",
+    "Évités (déjà faits récemment) : Sport, Animaux, Histoire, Records, Sciences, Cinéma"
    ],
    "duree": 0.0
   },
@@ -18,11 +18,11 @@
    "role": "Rédaction du quiz",
    "debut": 0.0,
    "statut": "ok",
-   "message": "3 questions tirées de la banque vérifiée (12 restantes)",
+   "message": "3 questions tirées de la banque vérifiée (9 restantes)",
    "details": [
-    "Quel organe pompe le sang ?",
-    "Quelle récompense remet le Festival de Cannes ?",
-    "Combien d'anneaux sur le drapeau olympique ?"
+    "Quel fleuve traverse Paris ?",
+    "Combien de secondes y a-t-il dans une heure ?",
+    "Combien de minutes compte une journée ?"
    ],
    "duree": 0.0
   },
@@ -42,90 +42,90 @@
    "statut": "ok",
    "message": "Voix, musique et bruitages prêts, durée 31.9 s",
    "details": [
-    "Accroche : Si tu fais trois sur trois, t'es un vrai génie.",
+    "Accroche : Arrête de scroller, et réponds vite !",
     "Voix : Piper fr-siwis (gratuite)",
     "Musique générée, libre de droits"
    ],
-   "duree": 5.05
+   "duree": 3.11
   },
   {
    "nom": "Zoé",
    "role": "Montage",
-   "debut": 5.05,
+   "debut": 3.11,
    "statut": "ok",
-   "message": "Vidéo montée : quiz_050.mp4",
+   "message": "Vidéo montée : quiz_051.mp4",
    "details": [
     "1080×1920, 30 i/s, H.264"
    ],
-   "duree": 21.33
+   "duree": 14.6
   },
   {
    "nom": "Sam",
    "role": "Contrôle qualité",
-   "debut": 26.38,
+   "debut": 17.71,
    "statut": "ok",
    "message": "Vidéo conforme",
    "details": [
     "Format vertical OK",
     "Son présent",
-    "Durée 31.8 s",
-    "Poids 3.7 Mo"
+    "Durée 31.9 s",
+    "Poids 3.6 Mo"
    ],
-   "duree": 0.05
+   "duree": 0.04
   },
   {
    "nom": "Noé",
    "role": "Publication",
-   "debut": 26.43,
+   "debut": 17.74,
    "statut": "ok",
    "message": "Rangée dans « Mes TikToks », prête à publier",
    "details": [
-    "Fichier : tiktoks/2026-12-31_quiz_050.mp4",
+    "Fichier : tiktoks/2027-01-01_quiz_051.mp4",
     "Légende : Quiz culture G : t'as eu combien ? 🧠 #quiz #culturegenerale #apprendresurtiktok",
     "Comptes TikTok/YouTube pas encore connectés"
    ],
-   "duree": 0.02
+   "duree": 0.0
   }
  ],
  "source": "banque",
- "video": "quiz_050.mp4",
- "duree_totale": 26.5,
+ "video": "quiz_051.mp4",
+ "duree_totale": 17.7,
  "quiz": [
   {
-   "theme": "Corps humain",
-   "question": "Quel organe pompe le sang ?",
+   "theme": "Géographie",
+   "question": "Quel fleuve traverse Paris ?",
    "options": [
-    "Les poumons",
-    "Le cœur",
-    "Le foie"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : Le cœur !",
-   "bonus": "Il bat environ 100 000 fois par jour."
-  },
-  {
-   "theme": "Cinéma",
-   "question": "Quelle récompense remet le Festival de Cannes ?",
-   "options": [
-    "L'Oscar",
-    "La Palme d'or",
-    "Le César"
-   ],
-   "bonne": 1,
-   "reponse_voix": "Réponse B : La Palme d'or !",
-   "bonus": "Le festival existe depuis 1946."
-  },
-  {
-   "theme": "Sport",
-   "question": "Combien d'anneaux sur le drapeau olympique ?",
-   "options": [
-    "Cinq",
-    "Quatre",
-    "Six"
+    "La Seine",
+    "La Loire",
+    "La Garonne"
    ],
    "bonne": 0,
-   "reponse_voix": "Réponse A : Cinq !",
-   "bonus": "Ils symbolisent l'union des continents."
+   "reponse_voix": "Réponse A : La Seine !",
+   "bonus": "Elle se jette dans la Manche, au Havre."
+  },
+  {
+   "theme": "Records",
+   "question": "Combien de secondes y a-t-il dans une heure ?",
+   "options": [
+    "3600",
+    "6000",
+    "1200"
+   ],
+   "bonne": 0,
+   "reponse_voix": "Réponse A : 3600 !",
+   "bonus": "60 minutes × 60 secondes."
+  },
+  {
+   "theme": "Records",
+   "question": "Combien de minutes compte une journée ?",
+   "options": [
+    "1240",
+    "1440",
+    "2400"
+   ],
+   "bonne": 1,
+   "reponse_voix": "Réponse B : 1440 !",
+   "bonus": "24 heures × 60 minutes."
   }
  ]
 }
